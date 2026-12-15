@@ -1,0 +1,996 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>NINEONEONE MEDIA</title>
+<meta name="claude:search" content="NINEONEONE MEDIA is a Caribbean broadcasting and entertainment hub website with live TV, live radio, news, death announcements and memorials, shows, music, movies, talent discovery, farming tips, events and livestream booking. Visitors watch, listen, search, vote, submit tips and talent, book services and manage a profile. Midnight blue and electric red cinematic streaming-style design with a Pitons night skyline. Like a TV station portal, streaming app or community media platform.">
+<meta name="description" content="NINEONEONE MEDIA — One Platform. Endless Entertainment. Stay Connected. Live TV, radio, news and entertainment from Saint Lucia to the world.">
+<meta name="theme-color" content="#0a1230">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3f5fa,#060b1f);--bg2:light-dark(#fff,#0d1636);--bg3:light-dark(#e6eaf3,#152150);--ink:light-dark(#0a1230,#f2f4f8);--mut:light-dark(#4a5470,#a9b2c8);--red:#ff1f3d;--red2:light-dark(#d1001d,#ff4d66);--sil:light-dark(#7d8799,#c3cad6);--line:light-dark(#d3d9e6,#22305e);--neon:#36e0ff;--gold:#c9a24a;--navy:#0f1f4a;--bn:0px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;padding-bottom:calc(var(--bn) + env(safe-area-inset-bottom))}
+h1,h2,h3{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;line-height:1.05;letter-spacing:.01em;margin:0 0 .4em}
+h1{font-size:clamp(40px,7vw,72px)}h2{font-size:clamp(32px,4.4vw,46px)}h3{font-size:24px}
+a{color:inherit}p{margin:.3em 0 .8em}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+.scroll{overflow-x:auto}pre{overflow-x:auto}code{overflow-wrap:anywhere}html{scroll-padding-top:120px}
+button,.btn{font:600 15px/1 Inter,sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;gap:8px;text-decoration:none;justify-content:center}
+.btn.red,button.red{background:var(--red);border-color:var(--red);color:#fff}.btn.ghost{background:transparent}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--neon);outline-offset:2px}
+button:disabled{opacity:.45;cursor:not-allowed}
+input,select,textarea{font:16px Inter,sans-serif;width:100%;padding:11px 13px;border-radius:12px;border:1px solid var(--line);background:var(--bg2);color:var(--ink)}
+label{display:grid;gap:5px;font-weight:600;font-size:14px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr))}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:18px}
+.sec{padding:40px 0}.sec>.wrap>h2{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap}
+.mut{color:var(--mut)}.small{font-size:13px}.tag{display:inline-block;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;background:var(--bg3);color:var(--ink)}
+.tag.live{background:var(--red);color:#fff}.note{font-size:13px;color:var(--mut);font-style:italic}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px}.chips button{flex:none;min-height:40px}.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+[data-view]{display:none}[data-view].on{display:block}
+.thumb{aspect-ratio:16/9;border-radius:14px;display:grid;place-items:center;color:#fff;font:400 26px "Bebas Neue",sans-serif;text-align:center;padding:10px;position:relative;overflow:hidden}
+.form{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}.form .full{grid-column:1/-1}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
+.top{display:flex;align-items:center;gap:10px;min-height:64px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;flex:none}
+.logo b{font:400 25px/1 "Bebas Neue",sans-serif;letter-spacing:.04em}.logo b span{color:var(--red2)}
+.logo svg .ring{transform-origin:24px 24px;animation:pulse 2.4s ease-out infinite}.logo svg .ring2{animation-delay:1.2s}
+@keyframes pulse{0%{transform:scale(.6);opacity:1}100%{transform:scale(1.25);opacity:0}}
+.top .sp{flex:1}
+.top .q{max-width:260px}
+.iconb{min-width:44px;padding:0;border-radius:12px}
+nav.main{display:flex;gap:2px;overflow-x:auto;padding:0 16px 8px;max-width:1240px;margin:0 auto;scrollbar-width:none}
+nav.main a{flex:none;font:700 13px Inter;padding:9px 12px;border-radius:999px;text-decoration:none;color:var(--mut)}
+nav.main a.on{background:var(--ink);color:var(--bg)}
+.ticker{background:var(--red);color:#fff;display:flex;align-items:center;overflow:hidden;font-weight:600;font-size:14px}
+.ticker strong{flex:none;background:#0a1230;padding:8px 14px;font:400 18px "Bebas Neue";letter-spacing:.05em}
+.ticker .tr{white-space:nowrap;animation:tick 60s linear infinite;padding-left:100%}
+.ticker:hover .tr{animation-play-state:paused}
+@keyframes tick{to{transform:translateX(-100%)}}
+@media(max-width:760px){.top .q,.hide-m{display:none}.logo b{font-size:18px}.logo svg{width:36px;height:36px}.top{gap:6px}}
+</style>
+<header>
+ <div class="wrap top">
+  <a class="logo" href="#home" aria-label="NINEONEONE MEDIA home">
+   <svg width="44" height="44" viewBox="0 0 48 48" aria-hidden="true"><circle class="ring" cx="24" cy="24" r="20" fill="none" stroke="#ff1f3d" stroke-width="2"/><circle class="ring ring2" cx="24" cy="24" r="20" fill="none" stroke="#36e0ff" stroke-width="1.5"/><circle cx="24" cy="24" r="17" fill="#0a1230"/><text x="24" y="31" text-anchor="middle" font-family="Bebas Neue,Impact" font-size="21" fill="#fff">9<tspan fill="#ff1f3d">11</tspan></text></svg>
+   <b>NINEONEONE <span>MEDIA</span></b>
+  </a>
+  <span class="sp"></span>
+  <input class="q" id="hq" type="search" placeholder="Search everything" aria-label="Search the site">
+  <a class="btn red hide-m" href="#live-tv">● Watch live TV</a>
+  <a class="btn hide-m" href="#live-radio">Listen live radio</a>
+  <select id="lang" aria-label="Language" style="width:auto;min-height:44px"><option value="en">EN</option><option value="kw">KW</option></select>
+  <button class="iconb" id="themeB" aria-label="Switch light or dark mode">◐</button>
+ </div>
+ <nav class="main" id="nav" aria-label="Main"></nav>
+ <div class="ticker" role="marquee" aria-label="Breaking news"><strong>BREAKING</strong><div class="tr" id="tick"></div></div>
+</header>
+
+<main>
+<!-- HOME -->
+<section data-view="home">
+<style>
+.hero{position:relative;color:#fff;background:#060b1f;overflow:hidden}
+.hero svg.sky{position:absolute;inset:0;width:100%;height:100%}
+.hero .in{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px;align-items:center;min-height:min(78vh,640px);padding:48px 16px}
+.hero h1{font-size:clamp(46px,8vw,92px);text-shadow:0 4px 30px rgba(0,0,0,.5)}
+.hero h1 em{font-style:normal;color:var(--red)}
+.hero p.lead{font-size:18px;max-width:34em;color:#dfe4ee}
+.hero .btn{min-height:54px;font-size:16px;padding:0 24px}
+.hero .btn:not(.red){background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.35)}
+.onair{background:rgba(6,11,31,.72);border:1px solid rgba(255,255,255,.18);border-radius:20px;padding:18px;backdrop-filter:blur(8px)}
+.onair .scr{aspect-ratio:16/9;border-radius:12px;background:linear-gradient(135deg,#0f1f4a,#ff1f3d 140%);display:grid;place-items:center;margin-bottom:12px;position:relative;overflow:hidden}
+.onair .scr .bars{position:absolute;inset:0;background:repeating-linear-gradient(90deg,#c3cad6 0 12.5%,#ffe600 0 25%,#36e0ff 0 37.5%,#2ecc71 0 50%,#ff3dd2 0 62.5%,#ff1f3d 0 75%,#2846ff 0 87.5%,#0a1230 0);opacity:.18}
+.onair .scr b{position:relative;font:400 30px "Bebas Neue";text-align:center;padding:0 10px}
+@media(max-width:820px){.hero .in{grid-template-columns:1fr;min-height:0}}
+.car{display:grid;grid-auto-flow:column;grid-auto-columns:min(82%,380px);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.car>*{scroll-snap-align:start}
+.cd{display:flex;gap:6px}.cd span{background:var(--bg3);border-radius:10px;padding:6px 8px;text-align:center;min-width:48px;font:400 24px/1 "Bebas Neue"}.cd small{display:block;font:600 10px Inter;color:var(--mut)}
+.split{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:20px}@media(max-width:860px){.split{grid-template-columns:1fr}}
+.li{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);align-items:center}.li:last-child{border:0}
+.av{width:56px;height:56px;border-radius:50%;flex:none;display:grid;place-items:center;font:400 22px "Bebas Neue";color:#fff}
+.band{background:var(--navy);color:#fff}.band .card{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.15);color:#fff}.band .mut{color:#b9c2d8}
+</style>
+<div class="hero">
+ <svg class="sky" viewBox="0 0 1200 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <defs><linearGradient id="gs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#060b1f"/><stop offset=".55" stop-color="#14205a"/><stop offset=".8" stop-color="#7a1240"/><stop offset="1" stop-color="#ff1f3d"/></linearGradient>
+  <linearGradient id="gw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a0f3a"/><stop offset="1" stop-color="#060b1f"/></linearGradient>
+  <radialGradient id="gm"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#c3cad6" stop-opacity="0"/></radialGradient></defs>
+  <rect width="1200" height="640" fill="url(#gs)"/>
+  <g fill="#fff" opacity=".8"><circle cx="90" cy="60" r="1.4"/><circle cx="240" cy="120" r="1"/><circle cx="420" cy="40" r="1.6"/><circle cx="610" cy="90" r="1"/><circle cx="760" cy="30" r="1.3"/><circle cx="1010" cy="70" r="1.2"/><circle cx="1140" cy="140" r="1"/><circle cx="330" cy="200" r="1"/><circle cx="880" cy="180" r="1.2"/></g>
+  <circle cx="930" cy="130" r="70" fill="url(#gm)" opacity=".5"/><circle cx="930" cy="130" r="34" fill="#eef1f6"/>
+  <g transform="translate(1050 250)"><rect x="-3" y="0" width="6" height="210" fill="#0a1230"/><path d="M-30 210 L0 0 L30 210" fill="none" stroke="#0a1230" stroke-width="4"/><circle r="6" fill="#ff1f3d"/>
+   <g fill="none" stroke="#36e0ff" stroke-width="2"><circle class="w1" r="24" opacity=".8"/><circle class="w2" r="44" opacity=".5"/><circle class="w3" r="66" opacity=".25"/></g></g>
+  <path d="M0 470 L380 470 L470 250 Q500 190 530 250 L600 470 L640 470 L700 330 Q725 290 750 330 L820 470 L1200 470 L1200 640 L0 640Z" fill="#05081a"/>
+  <rect y="470" width="1200" height="170" fill="url(#gw)"/>
+  <g stroke="#ff4d66" stroke-width="2" opacity=".55"><line x1="420" y1="500" x2="560" y2="500"/><line x1="460" y1="520" x2="540" y2="520"/><line x1="680" y1="505" x2="780" y2="505"/><line x1="900" y1="490" x2="980" y2="490"/></g>
+  <g stroke="#c3cad6" stroke-width="1.5" opacity=".35"><line x1="880" y1="545" x2="980" y2="545"/><line x1="900" y1="565" x2="960" y2="565"/></g>
+ </svg>
+ <div class="wrap in">
+  <div>
+   <span class="tag live">● ON AIR NOW</span>
+   <h1>One platform.<br>Endless <em>entertainment.</em><br>Stay connected.</h1>
+   <p class="lead">Live television, radio, news, music and movies from Saint Lucia to the Caribbean and the diaspora — free to watch, no sign-up needed.</p>
+   <div class="row"><a class="btn red" href="#live-tv">▶ Watch live TV</a><a class="btn" href="#live-radio">🎧 Listen live radio</a></div>
+  </div>
+  <a class="onair" href="#live-tv" style="text-decoration:none;color:#fff">
+   <div class="scr"><div class="bars"></div><b id="heroNow">—</b></div>
+   <div class="row" style="justify-content:space-between"><span><span class="tag live">LIVE</span> <span id="heroTime" class="small"></span></span><span class="small" style="color:#c3cad6">Up next: <b id="heroNext"></b></span></div>
+  </a>
+ </div>
+</div>
+
+<div class="sec"><div class="wrap">
+ <h2>Featured <span class="row"><button aria-label="Previous" data-car="-1">‹</button><button aria-label="Next" data-car="1">›</button></span></h2>
+ <div class="car" id="feat" tabindex="0"></div>
+ <p class="note">Sample features — replace from the Admin dashboard.</p>
+</div></div>
+
+<div class="sec" style="padding-top:0"><div class="wrap split">
+ <div>
+  <h2>Trending now <a class="btn ghost" href="#news">All news</a></h2>
+  <div class="grid" id="homeNews"></div>
+ </div>
+ <div class="card">
+  <h3>Programme schedule</h3>
+  <p class="small mut">Saint Lucia time (AST) · your time shown alongside</p>
+  <div id="homeSched"></div>
+  <a class="btn" style="margin-top:10px" href="#shows">Full schedule</a>
+ </div>
+</div></div>
+
+<div class="sec band"><div class="wrap">
+ <h2>Upcoming live events <a class="btn ghost" style="color:#fff;border-color:rgba(255,255,255,.4)" href="#events">Calendar</a></h2>
+ <div class="grid" id="homeEvents"></div>
+</div></div>
+
+<div class="sec"><div class="wrap split">
+ <div>
+  <h2>Featured artists &amp; rising stars <a class="btn ghost" href="#rising-stars">Discover</a></h2>
+  <div class="grid" id="homeArtists"></div>
+  <h2 style="margin-top:32px">New music &amp; movie releases</h2>
+  <div class="grid" id="homeRel"></div>
+  <h2 style="margin-top:32px">Most watched</h2>
+  <div class="grid" id="homeTop"></div>
+ </div>
+ <div>
+  <div class="card" style="border-color:var(--gold)">
+   <h3 style="font-family:'Cormorant Garamond',serif;font-weight:600;font-size:28px">Latest death announcements</h3>
+   <div id="homeMem"></div>
+   <a class="btn" href="#memorials">All announcements</a>
+  </div>
+  <div class="card" style="margin-top:16px" id="appCard1"></div>
+  <div class="card" style="margin-top:16px"><h3>Follow us</h3><div class="row" id="soc1"></div></div>
+ </div>
+</div></div>
+</section>
+
+<!-- LIVE TV -->
+<section data-view="live-tv">
+<style>
+.player{position:relative;background:#000;border-radius:18px;overflow:hidden;aspect-ratio:16/9;color:#fff}
+.player video{width:100%;height:100%;display:block;background:#000}
+.player .card0{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:16px;background:repeating-linear-gradient(90deg,#c3cad6 0 12.5%,#ffe600 0 25%,#36e0ff 0 37.5%,#2ecc71 0 50%,#ff3dd2 0 62.5%,#ff1f3d 0 75%,#2846ff 0 87.5%,#0a1230 0)}
+.player .card0 div{background:rgba(6,11,31,.88);padding:18px 22px;border-radius:14px;max-width:440px}
+.player .st{position:absolute;top:12px;left:12px;display:flex;gap:8px}
+.pctl{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.chat{height:340px;overflow-y:auto;display:grid;align-content:start;gap:8px;font-size:14px}
+.chat p{margin:0}.chat b{color:var(--red2)}
+.guide td,.guide th{padding:10px;border-bottom:1px solid var(--line);text-align:left}.guide table{width:100%;border-collapse:collapse}
+.guide tr.now{background:color-mix(in srgb,var(--red) 14%,transparent)}
+</style>
+<div class="sec"><div class="wrap split">
+ <div>
+  <h1>NINEONEONE TV <span class="tag live" style="vertical-align:middle">● LIVE 24/7</span></h1>
+  <div class="player" id="pl">
+   <video id="tv" playsinline preload="none" aria-label="Live television"></video>
+   <div class="card0" id="tvCard"><div><h3 id="tvNow">—</h3><p class="small">Live stream placeholder. Add the TV stream URL (HLS .m3u8 or MP4) in Admin → Streaming and it plays here, with automatic reconnection.</p><button class="red" id="tvPlay">▶ Play</button></div></div>
+   <div class="st"><span class="tag live">LIVE</span><span class="tag" id="tvStat">Ready</span></div>
+  </div>
+  <div class="pctl">
+   <button id="tvFs">⛶ Full screen</button><button id="tvPip">Picture-in-picture</button><button id="tvCast">Cast / AirPlay</button>
+   <select id="tvQ" style="width:auto" aria-label="Quality"><option>Auto</option><option>4K (where available)</option><option>HD 1080p</option><option>720p</option><option>Low-data 360p</option></select>
+   <button id="tvRem">🔔 Remind me</button>
+  </div>
+  <h2 style="margin-top:30px">Live programme guide</h2>
+  <div class="guide scroll"><table class="stack"><thead><tr><th>Saint Lucia</th><th>Your time</th><th>Programme</th><th></th></tr></thead><tbody id="guide"></tbody></table></div>
+  <p class="note">Schedule outside Sak Pasé and Crossing Midnight is sample.</p>
+  <h2 style="margin-top:30px">Catch-up &amp; on demand</h2>
+  <div class="chips" id="vodChips"></div>
+  <div class="grid" id="vod"></div>
+ </div>
+ <div class="card"><h3>Live chat</h3><p class="small mut">Moderated · be respectful</p>
+  <div class="chat" id="tvChat" aria-live="polite"></div>
+  <form class="row" data-chat="tvChat" style="margin-top:10px;flex-wrap:nowrap"><input name="m" placeholder="Say something" aria-label="Chat message" required maxlength="200"><button class="red">Send</button></form>
+ </div>
+</div></div>
+</section>
+
+<!-- LIVE RADIO -->
+<section data-view="live-radio">
+<style>
+.rad{background:linear-gradient(135deg,#0a1230,#3b0a2a 70%,#ff1f3d);color:#fff;border-radius:22px;padding:24px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px;align-items:center}
+.art{width:min(42vw,220px);aspect-ratio:1;border-radius:18px;display:grid;place-items:center;font:400 44px/1 "Bebas Neue";text-align:center;box-shadow:0 20px 50px rgba(0,0,0,.4)}
+.big{width:88px;height:88px;border-radius:50%;font-size:34px;background:var(--red);color:#fff;border:0}
+.viz{display:flex;gap:4px;align-items:end;height:40px}.viz i{width:6px;background:var(--neon);border-radius:3px;height:20%;transition:height .15s}
+@media(max-width:640px){.rad{grid-template-columns:1fr;justify-items:center;text-align:center}}
+</style>
+<div class="sec"><div class="wrap">
+ <h1>NINEONEONE RADIO</h1>
+ <div class="rad">
+  <div class="art" id="rArt">911<br>FM</div>
+  <div>
+   <span class="tag live">● LIVE</span> <span class="small" id="rShow"></span>
+   <h2 id="rTitle" style="margin-top:8px">—</h2><p id="rArtist" style="color:#dfe4ee"></p>
+   <div class="row"><button class="big" id="rPlay" aria-label="Play radio">▶</button><div class="viz" id="viz" aria-hidden="true"></div>
+   <label style="flex:1;max-width:200px;color:#fff">Volume<input type="range" id="rVol" min="0" max="1" step=".05" value=".9" style="padding:0"></label></div>
+   <p class="small" style="color:#c3cad6">Keeps playing in the mini-player while you browse. Add your radio stream URL in Admin → Streaming. Track data shown is sample.</p>
+  </div>
+ </div>
+ <div class="split" style="margin-top:28px">
+  <div>
+   <h2>Recently played</h2><div id="recent" class="card"></div>
+   <h2 style="margin-top:28px">DJs &amp; presenters</h2><div class="grid" id="djs"></div>
+   <h2 style="margin-top:28px">Radio schedule</h2><div class="card" id="rSched"></div>
+  </div>
+  <div>
+   <div class="card"><h3>Request a song or dedication</h3>
+    <form class="form" data-form="Song request">
+     <label class="full">Your name<input name="name" required></label>
+     <label class="full">Song &amp; artist<input name="song" required></label>
+     <label class="full">Dedication (optional)<textarea name="msg" rows="3"></textarea></label>
+     <button class="red full">Send request</button></form>
+    <a class="btn" style="margin-top:12px;width:100%" href="https://wa.me/17582851311?text=Voice%20note%20for%20NINEONEONE%20Radio">🎙 Send a WhatsApp voice note</a>
+    <p class="small mut">WhatsApp +1 (758) 285-1311</p>
+   </div>
+   <div class="card" style="margin-top:16px"><h3>Listener poll</h3><div data-poll="radio"></div></div>
+  </div>
+ </div>
+</div></div>
+</section>
+
+<!-- NEWS -->
+<section data-view="news">
+<style>.news{display:grid;gap:16px}.art2{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:16px;align-items:start}@media(max-width:560px){.art2{grid-template-columns:1fr}}
+.ver{color:#1c9e5b;font-weight:700;font-size:12px}</style>
+<div class="sec"><div class="wrap">
+ <h1>News &amp; current affairs</h1>
+ <div class="grid" style="margin-bottom:18px">
+  <div class="card"><span class="tag">Weather · Castries</span><h3 style="margin-top:8px">29°C · Scattered showers</h3><p class="small mut">Sample — connect a weather feed in Admin.</p></div>
+  <div class="card"><span class="tag">Traffic &amp; roads</span><h3 style="margin-top:8px">1 overnight closure</h3><p class="small mut">See the Traffic category below.</p></div>
+  <div class="card"><span class="tag live">LIVE</span><h3 style="margin-top:8px">Press conferences</h3><p class="small mut">Streamed on NINEONEONE TV when scheduled.</p><a class="btn" href="#live-tv">Watch</a></div>
+ </div>
+ <div class="chips" id="newsChips" role="group" aria-label="News categories"></div>
+ <div class="split" style="margin-top:12px">
+  <div><div class="news" id="newsList"></div><p class="note">Sample stories — publish real stories from Admin.</p></div>
+  <div class="card" id="tip"><h3>Submit a news tip</h3><p class="small mut">Photos and videos go to our editors for review before anything is published.</p>
+   <form class="form" data-form="News tip">
+    <label class="full">What happened?<textarea name="story" rows="4" required></textarea></label>
+    <label>Where<input name="where" required></label><label>When<input name="when" type="datetime-local"></label>
+    <label class="full">Photos or video<input name="media" type="file" accept="image/*,video/*" multiple></label>
+    <label class="full">Your phone or email (kept private)<input name="contact"></label>
+    <button class="red full">Send to newsroom</button></form>
+  </div>
+ </div>
+</div></div>
+</section>
+
+<!-- MEMORIALS -->
+<section data-view="memorials">
+<style>
+.mem{--m:#0f1f4a;background:light-dark(#fbfaf6,#0b1430);color:light-dark(#0f1f4a,#f3efe4)}
+.mem h1,.mem h2,.mem h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600}
+.mem .card{background:light-dark(#fff,#111d42);border-color:light-dark(#e6dcc2,#3a3a2a)}
+.mem .gold{color:var(--gold)}
+.mcard{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;cursor:pointer;text-align:left;border-radius:18px;padding:16px;font:inherit;align-items:start}
+.portrait{width:96px;aspect-ratio:4/5;border-radius:12px;background:linear-gradient(160deg,#e9e2cf,#c9a24a);display:grid;place-items:center;font:600 30px "Cormorant Garamond";color:#0f1f4a}
+.candle{font-size:22px}
+</style>
+<div class="mem sec"><div class="wrap">
+ <p class="gold" style="font-weight:700;margin:0">In loving memory</p>
+ <h1 style="font-size:clamp(40px,6vw,60px)">Death announcements &amp; memorials</h1>
+ <p>Televised announcements in English and Kwéyòl, funeral details, livestreams and digital condolence books.</p>
+ <div class="row" style="margin:14px 0"><div class="chips" id="memLang"></div></div>
+ <div class="form" style="margin-bottom:16px">
+  <label>Name<input id="mQ" type="search" placeholder="Search by name"></label>
+  <label>Community<select id="mC"><option value="">All communities</option></select></label>
+  <label>Date of funeral<input id="mD" type="date"></label>
+ </div>
+ <div class="grid" id="memList" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr))"></div>
+ <p class="note">Sample entries for layout only — not real announcements.</p>
+ <div class="split" style="margin-top:30px">
+  <div class="card"><h2>Submit a death announcement</h2><p class="small">Every announcement is reviewed and approved before publication.</p>
+   <form class="form" data-form="Death announcement">
+    <label>Full name of the deceased<input name="name" required></label><label>Age<input name="age" type="number" min="0"></label>
+    <label>Community<input name="community" required></label><label>Date of passing<input name="died" type="date"></label>
+    <label>Funeral date &amp; time<input name="funeral" type="datetime-local"></label><label>Funeral location<input name="loc"></label>
+    <label>Announcement language<select name="lang"><option>English</option><option>Kwéyòl</option><option>Both</option></select></label>
+    <label>Package<select name="pkg"><option>Website listing</option><option>Radio announcement</option><option>Televised announcement</option><option>TV + radio + funeral livestream</option></select></label>
+    <label class="full">Biography &amp; survivors<textarea name="bio" rows="4"></textarea></label>
+    <label>Photograph<input name="photo" type="file" accept="image/*"></label><label>Audio or video announcement<input name="av" type="file" accept="audio/*,video/*"></label>
+    <label class="full">Your name &amp; phone<input name="contact" required></label>
+    <button class="red full">Submit for approval &amp; payment</button></form>
+  </div>
+  <div class="card"><h3>Upcoming funeral services</h3><div id="funerals"></div>
+   <h3 style="margin-top:18px">Funeral livestreams</h3><p class="small">Families can book a dignified, professionally produced livestream.</p><a class="btn" href="#services">Book a livestream</a></div>
+ </div>
+</div></div>
+</section>
+
+<!-- SHOWS -->
+<section data-view="shows">
+<div class="sec"><div class="wrap">
+ <h1>Shows &amp; schedule</h1>
+ <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))">
+  <a class="card" href="#sak-pase" style="text-decoration:none;background:linear-gradient(135deg,#ffb300,#ff1f3d);color:#0a1230;border:0"><span class="tag">Mon–Fri · 5–7 AM</span><h2 style="font-size:54px;margin-top:10px">SAK PASÉ</h2><p style="font-weight:600">Koté Sent Lisi ka lévé, palé, épi sav sa ki ka pasé!</p><p class="small" id="spCd1"></p></a>
+  <a class="card" href="#crossing-midnight" style="text-decoration:none;background:linear-gradient(135deg,#000,#4a0a2e 60%,#5b1aa0);color:#fff;border:0"><span class="tag" style="background:#ff1f3d;color:#fff">Thursdays · 11 PM · 18+</span><h2 style="font-size:54px;margin-top:10px">CROSSING MIDNIGHT</h2><p style="font-weight:600">Hosted by JAHIM</p><p class="small" id="cmCd1"></p></a>
+ </div>
+ <h2 style="margin-top:32px">Weekly schedule</h2>
+ <div class="chips" id="dayChips"></div>
+ <div class="guide scroll"><table class="stack"><thead><tr><th>Saint Lucia</th><th>Your time</th><th>Programme</th><th></th></tr></thead><tbody id="weekG"></tbody></table></div>
+</div></div>
+</section>
+
+<!-- SAK PASE -->
+<section data-view="sak-pase">
+<style>.sp{background:linear-gradient(180deg,#ffb300,#ff6a1f 55%,#ff1f3d);color:#0a1230}.sp .card{background:rgba(255,255,255,.9);border:0;color:#0a1230}</style>
+<div class="sp sec"><div class="wrap">
+ <span class="tag" style="background:#0a1230;color:#fff">Morning show · Monday to Friday · 5:00–7:00 AM AST</span>
+ <h1 style="font-size:clamp(64px,12vw,140px);margin-top:10px">SAK PASÉ</h1>
+ <p style="font-size:20px;font-weight:700">“Koté Sent Lisi ka lévé, palé, épi sav sa ki ka pasé!”</p>
+ <div class="row" style="margin:16px 0"><a class="btn red" href="#live-tv">▶ Watch live</a><a class="btn" href="#live-radio">Listen live</a><a class="btn" href="https://wa.me/17582851311?text=Sak%20Pas%C3%A9%20shout-out">WhatsApp the show</a><span class="cd" id="spCd"></span></div>
+ <div class="grid">
+  <div class="card"><h3>On the show</h3><ul id="spSeg" style="padding-left:18px;margin:0"></ul></div>
+  <div class="card"><h3>Birthday greetings &amp; shout-outs</h3>
+   <form class="form" data-form="Sak Pasé shout-out"><label class="full">For<input name="for" required></label><label class="full">Message<textarea name="m" rows="3" required></textarea></label><label class="full">From<input name="from" required></label><button class="red full">Send shout-out</button></form></div>
+  <div class="card"><h3>Today’s discussion poll</h3><div data-poll="sak"></div></div>
+ </div>
+ <h2 style="margin-top:28px">Previous episodes &amp; highlights</h2><div class="grid" id="spEp"></div>
+ <p class="note" style="color:#0a1230">Episode list is sample.</p>
+</div></div>
+</section>
+
+<!-- CROSSING MIDNIGHT -->
+<section data-view="crossing-midnight">
+<style>.cm{background:radial-gradient(circle at 80% 0,#5b1aa0,transparent 50%),radial-gradient(circle at 0 100%,#8a0a2a,transparent 50%),#050208;color:#f4eef8;min-height:70vh}
+.cm .card{background:rgba(255,255,255,.05);border-color:rgba(255,61,210,.35);color:#f4eef8}.cm .mut{color:#c7b8d6}
+.cm h1{font-size:clamp(56px,10vw,120px);color:#fff;text-shadow:0 0 18px #ff3dd2,0 0 40px #ff1f3d}
+.gate{display:grid;place-items:center;min-height:60vh;text-align:center}</style>
+<div class="cm sec"><div class="wrap">
+ <div class="gate" id="cmGate"><div class="card" style="max-width:520px"><h2>18+ only</h2><p>Crossing Midnight contains mature conversations about love, intimacy and relationships. Viewer discretion is advised.</p><p class="mut small">Please confirm you are 18 or older to continue.</p><div class="row" style="justify-content:center"><button class="red" id="cmYes">I am 18 or older</button><a class="btn" href="#home">Take me back</a></div></div></div>
+ <div id="cmBody" hidden>
+  <span class="tag" style="background:#ff1f3d;color:#fff">Every Thursday · 11:00 PM – 12:30 AM AST</span>
+  <h1>CROSSING MIDNIGHT</h1>
+  <p style="font-size:20px">Hosted by <b>JAHIM</b> — “When the Clock Strikes Midnight, the Truth Comes Out.”</p>
+  <div class="row" style="margin:14px 0"><a class="btn red" href="#live-tv">▶ Watch live</a><a class="btn" href="tel:+17582851311">Call in: +1 (758) 285-1311</a><span class="cd" id="cmCd"></span></div>
+  <div class="grid">
+   <div class="card"><h3>This week’s topic</h3><p id="cmTopic"></p><div data-poll="cm"></div></div>
+   <div class="card"><h3>Anonymous questions &amp; confessions</h3><p class="small mut">No name needed. Screened by producers before air.</p>
+    <form class="form" data-form="Crossing Midnight confession"><label class="full">Your question or confession<textarea name="q" rows="4" required></textarea></label><button class="red full">Send anonymously</button></form></div>
+   <div class="card"><h3>Moderated live chat</h3><div class="chat" id="cmChat" style="height:220px"></div>
+    <form class="row" data-chat="cmChat" style="margin-top:8px;flex-wrap:nowrap"><input name="m" placeholder="Join the conversation" aria-label="Chat message" required maxlength="200"><button class="red">Send</button></form></div>
+  </div>
+  <h2 style="margin-top:28px">Highlights, podcast replays &amp; guests</h2><div class="grid" id="cmEp"></div>
+  <p class="note mut">Episodes and guests are sample. Full episodes also on YouTube — add your channel link in Admin.</p>
+ </div>
+</div></div>
+</section>
+
+<!-- MUSIC -->
+<section data-view="music">
+<style>.top10 li{display:grid;grid-template-columns:42px minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}.top10 .n{font:400 30px "Bebas Neue";color:var(--red2)}.top10{list-style:none;padding:0;margin:0}</style>
+<div class="sec"><div class="wrap">
+ <h1>Entertainment central · Music</h1>
+ <div class="chips" id="genres"></div>
+ <div class="split" style="margin-top:14px">
+  <div>
+   <h2>Latest releases &amp; premieres</h2><div class="grid" id="rel"></div>
+   <h2 style="margin-top:28px">Artists</h2><div class="grid" id="artists"></div>
+   <h2 style="margin-top:28px">DJ mixes &amp; live performances</h2><div class="grid" id="mixes"></div>
+  </div>
+  <div>
+   <div class="card"><h3>Weekly Top 10 · Caribbean chart</h3><ol class="top10" id="top10"></ol><p class="note">Sample chart.</p></div>
+   <div class="card" style="margin-top:16px"><h3>Independent artists: submit your music</h3>
+    <form class="form" data-form="Music submission"><label class="full">Artist name<input name="artist" required></label><label class="full">Song title<input name="title" required></label><label>Genre<select name="genre" id="subGenre"></select></label><label>Audio file<input name="file" type="file" accept="audio/*" required></label><label class="full"><span><input type="checkbox" name="rights" required style="width:auto"> I own or control the rights to this music</span></label><button class="red full">Submit for review</button></form></div>
+  </div>
+ </div>
+</div></div>
+</section>
+
+<!-- MOVIES -->
+<section data-view="movies">
+<div class="sec"><div class="wrap">
+ <h1>Entertainment central · Movies</h1>
+ <div id="cont"></div>
+ <div class="chips" id="movChips"></div>
+ <div class="grid" id="movs" style="margin-top:10px"></div>
+ <h2 style="margin-top:28px">My watchlist</h2><div class="grid" id="wl"></div>
+ <p class="note">Titles are sample. Only properly authorised or licensed content is published.</p>
+</div></div>
+</section>
+
+<!-- RISING STARS -->
+<section data-view="rising-stars">
+<style>.rs{background:linear-gradient(120deg,#0a1230,#2846ff 60%,#36e0ff);color:#fff;border-radius:22px;padding:28px}</style>
+<div class="sec"><div class="wrap">
+ <div class="rs"><h1>Rising stars — discover new talent</h1><p style="font-size:18px;max-width:40em">Singers, actors, DJs, dancers, comedians, filmmakers, models, creators and poets — get seen, get voted, get booked.</p><a class="btn red" href="#rsForm" style="min-height:56px;font-size:17px">★ GET DISCOVERED — SUBMIT YOUR TALENT</a></div>
+ <div class="split" style="margin-top:24px">
+  <div>
+   <div class="chips" id="talChips"></div>
+   <div class="grid" id="tal" style="margin-top:10px"></div>
+   <p class="note">Sample profiles.</p>
+  </div>
+  <div>
+   <div class="card" id="fotw"></div>
+   <div class="card" style="margin-top:16px"><h3>Talent competition</h3><p>Monthly showdown — the top three by public vote perform live on NINEONEONE TV.</p><p class="small mut">Voting: one vote per artist per day.</p></div>
+  </div>
+ </div>
+ <div class="card" id="rsForm" style="margin-top:24px"><h2>Register your talent</h2>
+  <form class="form" data-form="Talent registration">
+   <label>Stage name<input name="name" required></label><label>Category<select name="cat" id="talCat"></select></label>
+   <label>Age (18+, or include guardian details)<input name="age" type="number" min="5" required></label><label>Community / country<input name="where"></label>
+   <label class="full">About you<textarea name="bio" rows="3"></textarea></label>
+   <label>Video audition<input name="vid" type="file" accept="video/*" required></label><label>Photo<input name="photo" type="file" accept="image/*"></label>
+   <label class="full">Phone or email<input name="contact" required></label>
+   <button class="red full">Submit for review</button></form></div>
+ <div class="card" style="margin-top:16px"><h3>Booking enquiries</h3><form class="form" data-form="Talent booking enquiry"><label>Artist<input name="artist" required></label><label>Event date<input name="d" type="date"></label><label class="full">Details<textarea name="m" rows="3" required></textarea></label><label class="full">Your contact<input name="c" required></label><button class="red full">Send enquiry</button></form></div>
+</div></div>
+</section>
+
+<!-- FARMING -->
+<section data-view="farming">
+<style>.farm{background:light-dark(#f2f7ec,#0b1a12)}.farm h1{color:light-dark(#1d5b2e,#8be29b)}.mo{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:3px;font-size:11px;text-align:center}.mo i{height:18px;border-radius:4px;background:var(--bg3)}.mo i.y{background:#2e9e4f}.mo i.h{background:#e0a400}</style>
+<div class="farm sec"><div class="wrap">
+ <h1>From soil to success</h1>
+ <p style="max-width:44em">Practical farming knowledge for Saint Lucian growers — from backyard gardens to livestock and hydroponics. Lessons in English, with Kwéyòl where available.</p>
+ <div class="grid" id="farmT" style="margin-top:16px"></div>
+ <div class="split" style="margin-top:28px">
+  <div class="card"><h2>Planting calendar</h2><p class="small mut">Saint Lucia: dry season roughly January–May, wet season roughly June–November. Green = sow, gold = harvest.</p><div id="cal"></div><p class="note">General guide — local conditions vary; confirm with an extension officer.</p></div>
+  <div class="card"><h2>Market prices</h2><div class="scroll"><table class="stack" style="width:100%;border-collapse:collapse"><thead><tr><th style="text-align:left">Produce</th><th style="text-align:left">Unit</th><th style="text-align:left">EC$</th><th style="text-align:left">Trend</th></tr></thead><tbody id="prices"></tbody></table></div><p class="note">Sample prices — update weekly from Admin.</p></div>
+ </div>
+ <div class="split" style="margin-top:20px">
+  <div class="card"><h3>Local farmers’ marketplace</h3><div id="mkt"></div><form class="form" data-form="Marketplace listing" style="margin-top:12px"><label>What are you selling?<input name="item" required></label><label>Price &amp; unit<input name="p" required></label><label>Community<input name="c"></label><label>Phone / WhatsApp<input name="ph" required></label><button class="red full">List my produce</button></form></div>
+  <div class="card"><h3>Ask a farmer</h3><form class="form" data-form="Ask a farmer"><label class="full">Your question<textarea name="q" rows="4" required></textarea></label><label>Crop or animal<input name="crop"></label><label>Photo (optional)<input name="ph" type="file" accept="image/*"></label><button class="red full">Ask</button></form></div>
+ </div>
+</div></div>
+</section>
+
+<!-- EVENTS -->
+<section data-view="events">
+<style>.calg{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}.calg div,.calg button{min-height:52px;border-radius:10px;padding:4px;font-size:13px}.calg button{display:block;text-align:left;border-radius:10px;align-items:start}.calg button.has{background:color-mix(in srgb,var(--red) 18%,var(--bg2));border-color:var(--red)}.calg button.td{outline:2px solid var(--neon)}.calg .h{font-weight:700;text-align:center;min-height:0;color:var(--mut)}</style>
+<div class="sec"><div class="wrap">
+ <h1>Live events &amp; entertainment calendar</h1>
+ <div class="split">
+  <div class="card"><div class="row" style="justify-content:space-between"><button id="pm" aria-label="Previous month">‹</button><h3 id="mTitle" style="margin:0"></h3><button id="nm" aria-label="Next month">›</button></div><div class="calg" id="calg" style="margin-top:10px"></div></div>
+  <div><div class="chips" id="evChips"></div><div id="evList"></div></div>
+ </div>
+ <p class="note">Event listings are sample — manage them from Admin.</p>
+</div></div>
+</section>
+
+<!-- SERVICES -->
+<section data-view="services">
+<div class="sec"><div class="wrap">
+ <h1>NINEONEONE PLATFORM — livestreaming &amp; media services</h1>
+ <p style="max-width:46em">Professional multi-camera livestreaming, photography, videography and broadcast advertising for every occasion.</p>
+ <div class="row" style="margin:10px 0"><span class="small mut">Show prices in</span><div class="chips" id="cur"></div></div>
+ <div class="grid" id="svc"></div>
+ <h2 style="margin-top:28px">Packages</h2><div class="grid" id="pkgs"></div><p class="note">Sample prices — set your own in Admin. EC$ 2.70 = US$1.</p>
+ <div class="split" style="margin-top:28px">
+  <div class="card"><h2>Book or request a quote</h2>
+   <form class="form" data-form="Service booking">
+    <label>Service<select name="svc" id="svcSel"></select></label><label>Package<select name="pkg" id="pkgSel"></select></label>
+    <label>Date<input name="d" type="date" required id="bkDate"></label><label>Location<input name="loc" required></label>
+    <label class="full">Details<textarea name="m" rows="3"></textarea></label><label>Name<input name="n" required></label><label>Phone / email<input name="c" required></label>
+    <button class="red full">Request booking &amp; secure payment</button></form>
+   <p class="small mut">Payment is collected securely once the booking is confirmed. Payment provider placeholder — connect in Admin.</p></div>
+  <div class="card"><h3>Availability</h3><p class="small mut">Next 21 days</p><div id="avail" class="calg"></div>
+   <h3 style="margin-top:18px">Portfolio</h3><div class="grid" id="port" style="grid-template-columns:repeat(2,minmax(0,1fr))"></div>
+   <h3 style="margin-top:18px">Client testimonials</h3><p class="small mut">Testimonials appear here once clients submit them.</p><form class="form" data-form="Testimonial"><label class="full">Your experience<textarea name="t" rows="2" required></textarea></label><label class="full">Name<input name="n" required></label><button class="full">Submit testimonial</button></form></div>
+ </div>
+</div></div>
+</section>
+
+<!-- CONTACT -->
+<section data-view="contact">
+<div class="sec"><div class="wrap split">
+ <div class="card"><h1>Contact us</h1><form class="form" data-form="Contact message"><label>Name<input name="n" required></label><label>Phone or email<input name="c" required></label><label class="full">Subject<select name="s"><option>General</option><option>Advertising &amp; sponsorship</option><option>News tip</option><option>Death announcement</option><option>Livestream booking</option><option>Technical support</option></select></label><label class="full">Message<textarea name="m" rows="5" required></textarea></label><button class="red full">Send message</button></form></div>
+ <div><div class="card"><h3>Call &amp; WhatsApp</h3><p style="font:400 34px 'Bebas Neue'">+1 (758) 285-1311</p><div class="row"><a class="btn red" href="tel:+17582851311">Call</a><a class="btn" href="https://wa.me/17582851311">WhatsApp</a></div><p class="small mut">www.thenineoneonemedia.com</p></div>
+  <div class="card" style="margin-top:16px"><h3>Social</h3><div class="row" id="soc2"></div><p class="small mut">Watch Nineoneone Media Spotlight on our channels.</p></div>
+  <div class="card" style="margin-top:16px" id="appCard2"></div></div>
+</div></div>
+</section>
+
+<!-- EXPLORE -->
+<section data-view="explore">
+<div class="sec"><div class="wrap">
+ <h1>Explore</h1>
+ <input id="eq" type="search" placeholder="Search shows, news, artists, movies, events, memorials…" aria-label="Search everything" style="font-size:18px;padding:16px">
+ <div id="eres" style="margin-top:16px"></div>
+ <div class="grid" id="eall" style="margin-top:20px"></div>
+</div></div>
+</section>
+
+<!-- PROFILE -->
+<section data-view="profile">
+<div class="sec"><div class="wrap" id="prof"></div></div>
+</section>
+
+<!-- ADMIN -->
+<section data-view="admin">
+<style>.kpi{font:400 40px/1 "Bebas Neue"}.q1{display:grid;gap:6px;padding:12px 0;border-bottom:1px solid var(--line)}</style>
+<div class="sec"><div class="wrap">
+ <h1>Admin dashboard</h1>
+ <p class="note">Demo admin. Changes save in this browser only. The live site needs a secure backend with staff logins (see the notes at the bottom).</p>
+ <div class="grid" id="kpis" style="margin:14px 0"></div>
+ <div class="split">
+  <div>
+   <div class="card"><h3>Approval queue</h3><div class="chips" id="qChips"></div><div id="queue"></div></div>
+   <div class="card" style="margin-top:16px"><h3>Publish breaking news</h3><form class="form" id="bnForm"><label class="full">Headline<input name="t" required></label><label>Category<select name="c" id="bnCat"></select></label><label><span><input type="checkbox" name="tick" checked style="width:auto"> Add to ticker</span></label><label class="full">Summary<textarea name="s" rows="3"></textarea></label><button class="red full">Publish</button></form></div>
+   <div class="card" style="margin-top:16px"><h3>Send push notification</h3><form class="form" id="pushForm"><label>Topic<select name="t"><option>Breaking news</option><option>Live TV</option><option>Upcoming programmes</option><option>Death announcements</option><option>Funeral livestreams</option><option>New music &amp; movies</option><option>Emergency</option></select></label><label class="full">Message<input name="m" required></label><button class="red full">Send</button></form><div id="pushLog" class="small mut"></div></div>
+  </div>
+  <div>
+   <div class="card"><h3>Streaming &amp; links</h3><form class="form" id="cfgForm">
+    <label class="full">TV stream URL (HLS/MP4)<input name="tvUrl" placeholder="https://…/live.m3u8"></label>
+    <label class="full">Radio stream URL<input name="radioUrl" placeholder="https://…/stream.mp3"></label>
+    <label class="full">YouTube channel<input name="youtube" placeholder="https://youtube.com/@…"></label>
+    <label>App Store link<input name="appStore"></label><label>Google Play link<input name="playStore"></label>
+    <label class="full">Ticker items (one per line)<textarea name="ticker" rows="4"></textarea></label>
+    <button class="red full">Save</button></form></div>
+   <div class="card" style="margin-top:16px"><h3>Staff roles</h3><div class="scroll"><table class="stack" style="width:100%;border-collapse:collapse"><thead><tr><th style="text-align:left">Role</th><th style="text-align:left">Can</th></tr></thead><tbody>
+    <tr><td>Owner</td><td>Everything, billing, roles</td></tr><tr><td>Editor</td><td>News, memorials, approvals</td></tr><tr><td>Producer</td><td>Schedule, streams, shows</td></tr><tr><td>Moderator</td><td>Chats, comments</td></tr><tr><td>Sales</td><td>Ads, bookings, reports</td></tr></tbody></table></div></div>
+   <div class="card" style="margin-top:16px"><h3>To go live</h3><ul class="small" style="padding-left:18px;margin:0" id="todo"></ul></div>
+  </div>
+ </div>
+</div></div>
+</section>
+</main>
+
+<style>
+footer{background:#060b1f;color:#c3cad6;padding:40px 0 30px;margin-top:20px}footer a{color:#fff;text-decoration:none}footer .grid a{display:block;padding:5px 0}
+.mini{position:fixed;left:12px;right:12px;bottom:calc(var(--bn) + 12px + env(safe-area-inset-bottom));z-index:45;max-width:520px;margin-left:auto;background:#0a1230;color:#fff;border:1px solid #2a3a72;border-radius:16px;padding:8px 10px;display:none;gap:10px;align-items:center;box-shadow:0 12px 40px rgba(0,0,0,.4)}
+.mini.on{display:flex}.mini button{background:var(--red);color:#fff;border:0;min-width:44px;padding:0}.mini .x{background:transparent}
+.mini div{flex:1;font-size:13px;line-height:1.3;overflow:hidden}.mini b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wa{position:fixed;right:14px;bottom:calc(var(--bn) + 84px + env(safe-area-inset-bottom));z-index:44;width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+.bnav{position:fixed;left:0;right:0;bottom:0;z-index:46;background:var(--bg2);border-top:1px solid var(--line);display:none;grid-template-columns:repeat(5,1fr);padding-bottom:env(safe-area-inset-bottom)}
+.bnav a{display:grid;justify-items:center;gap:2px;padding:8px 0;font:700 11px Inter;text-decoration:none;color:var(--mut);min-height:60px}.bnav a.on{color:var(--red2)}.bnav svg{width:26px;height:26px}
+@media(max-width:760px){:root{--bn:64px}.bnav{display:grid}}
+dialog{border:1px solid var(--line);border-radius:20px;background:var(--bg2);color:var(--ink);max-width:min(640px,94vw);width:100%;padding:22px;max-height:88vh}
+dialog::backdrop{background:rgba(6,11,31,.7)}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(var(--bn) + 90px);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:12px;z-index:60;font-weight:600;max-width:90vw;display:none}
+</style>
+<footer><div class="wrap">
+ <div class="logo" style="margin-bottom:10px"><b style="color:#fff">NINEONEONE <span style="color:#ff4d66">MEDIA</span></b></div>
+ <p>One Platform. Endless Entertainment. Stay Connected.<br>Watch • Listen • Discover • Connect • Be Entertained</p>
+ <div class="grid" id="fnav" style="margin:18px 0"></div>
+ <p class="small">Call &amp; WhatsApp +1 (758) 285-1311 · <a href="#admin">Admin</a> · All times Saint Lucia (AST, UTC−4) with your local time shown. © <span id="yr"></span> NINEONEONE MEDIA.</p>
+</div></footer>
+
+<div class="mini" id="mini" role="region" aria-label="Now playing"><button id="mPlay" aria-label="Play or pause">▶</button><div><b id="mT">NINEONEONE Radio</b><span id="mS">Live</span></div><a class="btn" id="mGo" href="#live-radio" style="min-height:40px;padding:0 12px;background:transparent;color:#fff;border-color:#2a3a72">Open</a><button class="x" id="mX" aria-label="Close player">✕</button></div>
+<a class="wa" href="https://wa.me/17582851311" aria-label="WhatsApp NINEONEONE MEDIA +1 758 285 1311"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3z"/></svg></a>
+<nav class="bnav" id="bnav" aria-label="Quick"></nav>
+<dialog id="dlg"><div id="dlgB"></div><div class="row" style="justify-content:flex-end;margin-top:14px"><button id="dlgX">Close</button></div></dialog>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const S={get(k,d){try{const v=localStorage.getItem('n11_'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('n11_'+k,JSON.stringify(v))}catch(e){}}};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const toast=m=>{const t=$('#toast');t.textContent=m;t.style.display='block';clearTimeout(toast.h);toast.h=setTimeout(()=>t.style.display='none',3200)};
+const dlg=$('#dlg');const modal=h=>{$('#dlgB').innerHTML=h;try{dlg.showModal()}catch(e){dlg.setAttribute('open','')}};
+$('#dlgX').onclick=()=>dlg.close();
+const G=['linear-gradient(135deg,#0f1f4a,#ff1f3d)','linear-gradient(135deg,#2846ff,#36e0ff)','linear-gradient(135deg,#5b1aa0,#ff3dd2)','linear-gradient(135deg,#0a1230,#c3cad6)','linear-gradient(135deg,#ff6a1f,#ffb300)','linear-gradient(135deg,#0b5d3b,#2ecc71)','linear-gradient(135deg,#3b0a2a,#ff1f3d)'];
+const g=i=>G[Math.abs(i)%G.length];
+const ini=n=>n.split(/\s+/).map(w=>w[0]).slice(0,2).join('').toUpperCase();
+
+/* config */
+const DEF={tvUrl:'',radioUrl:'',youtube:'',appStore:'',playStore:'',ticker:['Welcome to NINEONEONE MEDIA — live TV, radio and news, one click away','Sak Pasé, weekdays 5–7 AM on TV and radio','Crossing Midnight with JAHIM, Thursdays 11 PM','Submit news tips with photos and video from the News page','Book funeral, wedding and event livestreams from NINEONEONE PLATFORM']};
+let cfg=Object.assign({},DEF,S.get('cfg',{}));
+const drawTick=()=>{$('#tick').textContent=cfg.ticker.join('   ◆   ')};drawTick();
+
+/* navigation */
+const NAV=[['home','HOME'],['live-tv','LIVE TV'],['live-radio','LIVE RADIO'],['news','NEWS'],['memorials','DEATH ANNOUNCEMENTS'],['shows','SHOWS'],['movies','MOVIES'],['music','MUSIC'],['rising-stars','RISING STARS'],['farming','FARMING'],['events','LIVE EVENTS'],['services','SERVICES'],['contact','CONTACT']];
+const KW={home:'LAKAY',music:'MIZIK',news:'NOUVÈL',contact:'KONTAK'};
+let lang=S.get('lang','en');$('#lang').value=lang;
+const drawNav=()=>{$('#nav').innerHTML=NAV.map(([h,l])=>`<a href="#${h}" data-h="${h}">${lang=='kw'&&KW[h]?KW[h]:l}</a>`).join('');
+ $('#fnav').innerHTML=NAV.map(([h,l])=>`<a href="#${h}">${l.charAt(0)+l.slice(1).toLowerCase()}</a>`).join('')+'<a href="#sak-pase">Sak Pasé</a><a href="#crossing-midnight">Crossing Midnight</a><a href="#profile">My account</a>'};
+drawNav();
+$('#lang').onchange=e=>{lang=e.target.value;S.set('lang',lang);drawNav();route();if(lang=='kw')toast('Kwéyòl mode: draft labels — full Kwéyòl content is added by editors in Admin')};
+const IC={home:'<path d="M3 11 12 3l9 8v10h-6v-6H9v6H3z"/>',tv:'<rect x="2" y="5" width="20" height="13" rx="2"/><path d="M8 21h8M8 2l4 3 4-3"/>',radio:'<rect x="2" y="8" width="20" height="13" rx="2"/><circle cx="8" cy="14.5" r="3"/><path d="M15 12h4M15 16h4M6 8l12-5"/>',ex:'<circle cx="11" cy="11" r="7"/><path d="m21 21-5-5"/>',me:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/>'};
+$('#bnav').innerHTML=[['home','Home','home'],['live-tv','Live TV','tv'],['live-radio','Radio','radio'],['explore','Explore','ex'],['profile','Profile','me']].map(([h,l,i])=>`<a href="#${h}" data-h="${h}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">${IC[i]}</svg>${l}</a>`).join('');
+
+const views=$$('[data-view]').map(v=>v.dataset.view);
+function route(){let h=location.hash.slice(1);if(!views.includes(h))h='home';
+ $$('[data-view]').forEach(v=>v.classList.toggle('on',v.dataset.view==h));
+ $$('#nav a,#bnav a').forEach(a=>a.classList.toggle('on',a.dataset.h==h||(a.dataset.h=='shows'&&(h=='sak-pase'||h=='crossing-midnight'))));
+ const a=$(`#nav a[data-h="${h}"]`);if(a)a.scrollIntoView({block:'nearest',inline:'center'});
+ if(h=='profile')drawProfile();if(h=='admin')drawAdmin();if(h=='movies')drawMovies();
+ window.scrollTo(0,0);}
+addEventListener('hashchange',route);
+
+/* theme */
+const setTheme=t=>{if(t)document.documentElement.dataset.theme=t;else delete document.documentElement.dataset.theme};
+setTheme(S.get('theme',''));
+$('#themeB').onclick=()=>{const cur=document.documentElement.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');const n=cur=='dark'?'light':'dark';setTheme(n);S.set('theme',n)};
+
+/* time helpers: Saint Lucia = UTC-4, no DST */
+const OFF=4*3600e3;const ast=()=>new Date(Date.now()-OFF);
+const fAST=d=>d.toLocaleString('en-US',{timeZone:'America/St_Lucia',hour:'numeric',minute:'2-digit'});
+const fLoc=d=>d.toLocaleString([], {hour:'numeric',minute:'2-digit',weekday:'short'});
+const at=(dayOff,mins)=>{const a=ast();return new Date(Date.UTC(a.getUTCFullYear(),a.getUTCMonth(),a.getUTCDate()+dayOff)+mins*60e3+OFF)};
+const hm=s=>{const[h,m]=s.split(':').map(Number);return h*60+m};
+const ALL=[0,1,2,3,4,5,6],WK=[1,2,3,4,5];
+const SCHED=[
+ {d:WK,s:'05:00',e:'07:00',t:'Sak Pasé — Morning Show',v:'sak-pase',real:1},
+ {d:[0,6],s:'05:00',e:'07:00',t:'Weekend Gospel Morning'},
+ {d:ALL,s:'07:00',e:'09:00',t:'NINEONEONE News Morning'},
+ {d:ALL,s:'09:00',e:'12:00',t:'Community Hour & Announcements'},
+ {d:ALL,s:'12:00',e:'13:00',t:'Midday News & Death Announcements'},
+ {d:ALL,s:'13:00',e:'16:00',t:'Caribbean Music Videos'},
+ {d:ALL,s:'16:00',e:'18:00',t:'Rising Stars Showcase'},
+ {d:ALL,s:'18:00',e:'19:00',t:'Evening News & Weather'},
+ {d:ALL,s:'19:00',e:'21:00',t:'Movie Night'},
+ {d:ALL,s:'21:00',e:'23:00',t:'Soca, Dennery & Dancehall Mix'},
+ {d:[4],s:'23:00',e:'24:30',t:'Crossing Midnight with JAHIM (18+)',v:'crossing-midnight',real:1},
+ {d:[0,1,2,3,5,6],s:'23:00',e:'24:00',t:'Late Night Vibes'},
+ {d:ALL,s:'00:00',e:'05:00',t:'NINEONEONE Overnight'}];
+function dayList(dow){return SCHED.filter(x=>x.d.includes(dow)&&!(dow==5&&x.s=='00:00'&&false)).sort((a,b)=>hm(a.s)-hm(b.s))}
+function onNow(){const a=ast(),dow=a.getUTCDay(),m=a.getUTCHours()*60+a.getUTCMinutes();
+ const prev=(dow+6)%7;const late=SCHED.find(x=>x.d.includes(prev)&&hm(x.e)>1440&&m<hm(x.e)-1440);if(late)return late;
+ return SCHED.find(x=>x.d.includes(dow)&&m>=hm(x.s)&&m<hm(x.e)&&!(x.s=='00:00'&&SCHED.some(y=>y.d.includes(prev)&&hm(y.e)>1440&&m<hm(y.e)-1440)))||SCHED[SCHED.length-1]}
+function upNext(){const a=ast();let m=a.getUTCHours()*60+a.getUTCMinutes();for(let i=0;i<2;i++){const dow=(a.getUTCDay()+i)%7;const l=dayList(dow).filter(x=>hm(x.s)>(i?-1:m));if(l.length)return{x:l[0],day:i}}return{x:SCHED[0],day:1}}
+function nextOcc(days,mins){for(let i=0;i<8;i++){const dow=(ast().getUTCDay()+i)%7;const t=at(i,mins);if(days.includes(dow)&&t>Date.now())return t}}
+const cdHTML=t=>{let s=Math.max(0,(t-Date.now())/1e3|0);const d=s/86400|0;s%=86400;const h=s/3600|0;s%=3600;const m=s/60|0;s%=60;return[[d,'days'],[h,'hrs'],[m,'min'],[s,'sec']].map(([v,l])=>`<span>${String(v).padStart(2,'0')}<small>${l}</small></span>`).join('')};
+const schedRows=(dow,dayOff)=>dayList(dow).map(x=>{const t=at(dayOff,hm(x.s));const live=onNow()===x&&dayOff==0;return`<tr class="${live?'now':''}"><td>${fAST(t)}</td><td>${fLoc(t)}</td><td><b>${esc(x.t)}</b> ${live?'<span class="tag live">ON NOW</span>':''}</td><td>${x.v?`<a href="#${x.v}">Show page</a>`:`<button data-remind="${esc(x.t)}|${+t}">🔔</button>`}</td></tr>`}).join('');
+
+/* data (sample) */
+const NEWS=[
+ {c:'Saint Lucia',t:'Castries Market vendors gear up for the Christmas rush',s:'Extended trading hours this week as shoppers stock up on sorrel, ham and black cake ingredients.',m:22,v:1,vid:1},
+ {c:'Traffic',t:'Overnight lane closure on the highway near Bois d’Orange',s:'Road resurfacing from 9 PM to 5 AM through Friday; motorists asked to use alternate routes.',m:48,v:1},
+ {c:'Weather',t:'Showers and breezy conditions expected through the weekend',s:'Seas moderate; small-craft operators advised to exercise caution.',m:75,v:1},
+ {c:'Caribbean',t:'Regional airlines add holiday flights between the islands',s:'Extra seats on popular routes for the festive season.',m:120,v:1},
+ {c:'Sports',t:'Under-17 football squad named for regional qualifiers',s:'Twenty players called up after island-wide trials.',m:180,v:1,vid:1},
+ {c:'Business',t:'Small businesses urged to register for new export support programme',s:'Workshops for agro-processors and craft makers begin in January.',m:240,v:1},
+ {c:'Health',t:'Free blood pressure screening at community centres this Saturday',s:'Nurses will be on hand from 9 AM to 2 PM.',m:300,v:1},
+ {c:'Entertainment',t:'Dennery Segment producers team up for a New Year anthem',s:'The collaboration premieres on NINEONEONE Radio.',m:360,v:0},
+ {c:'Politics',t:'House sitting scheduled for next Tuesday',s:'Coverage live on NINEONEONE TV from 10 AM.',m:420,v:1},
+ {c:'Crime & safety',t:'Police issue holiday safety reminders for shoppers',s:'Keep valuables out of sight and report suspicious activity.',m:500,v:1},
+ {c:'International',t:'Diaspora groups in London and New York plan Christmas fundraisers',s:'Proceeds support schools and senior homes back home.',m:620,v:0},
+ {c:'Community',t:'Youth choir carol night this weekend at Derek Walcott Square',s:'All are welcome; bring a non-perishable food item.',m:700,v:1}];
+const NCATS=['All','Saint Lucia','Caribbean','International','Politics','Crime & safety','Sports','Business','Health','Weather','Traffic','Entertainment','Community'];
+let MEM=[
+ {id:'m1',n:'Marie-Thérèse Joseph',a:84,c:'Soufrière',d:'2026-12-08',f:'2026-12-19T10:00',l:'Church of the Assumption, Soufrière',b:'A devoted mother, grandmother and seamstress who dressed generations of brides in Soufrière.',kw:1,ls:1},
+ {id:'m2',n:'Augustin “Gus” Charles',a:71,c:'Gros Islet',d:'2026-12-10',f:'2026-12-21T14:00',l:'St Joseph the Worker Church, Gros Islet',b:'Fisherman, storyteller and lifelong cricket fan, known to all at the Friday street party.',kw:0,ls:1},
+ {id:'m3',n:'Hyacinth Florent',a:66,c:'Vieux Fort',d:'2026-12-11',f:'2026-12-22T11:00',l:'Vieux Fort Methodist Church',b:'Retired teacher who taught at the same primary school for 34 years.',kw:1,ls:0},
+ {id:'m4',n:'Peter Jn Baptiste',a:58,c:'Micoud',d:'2026-12-12',f:'2026-12-23T15:00',l:'Micoud Roman Catholic Church',b:'Farmer and deacon, remembered for his bananas, his laughter and his generosity.',kw:0,ls:1}].concat(S.get('memPub',[]));
+const ART=[{n:'Kaïa Rose',g:'Soca',f:'Rising star'},{n:'DJ Pyton',g:'Dennery Segment',f:'DJ'},{n:'Marlon Vibez',g:'Dancehall',f:'Artist'},{n:'Selah Mondesir',g:'Zouk',f:'Rising star'},{n:'Bouyon Brothers',g:'Bouyon',f:'Group'},{n:'Ezra Lionheart',g:'Reggae',f:'Artist'},{n:'Ti Kompa',g:'Kompa',f:'Band'},{n:'Nia Antoine',g:'Gospel',f:'Rising star'}];
+const GEN=['All','Dennery Segment','Soca','Reggae','Dancehall','Kompa','Bouyon','Zouk','Gospel','Country'];
+const SONGS=[['Wave Yuh Flag','Kaïa Rose','Soca'],['Lakay Riddim','DJ Pyton','Dennery Segment'],['Morning Light','Ezra Lionheart','Reggae'],['Pa Lésé Mwen','Selah Mondesir','Zouk'],['Jump & Wine','Bouyon Brothers','Bouyon'],['Island Gyal','Marlon Vibez','Dancehall'],['Kanmarad','Ti Kompa','Kompa'],['Grace Again','Nia Antoine','Gospel'],['Pitons High','Kaïa Rose','Soca'],['Road March Fever','DJ Pyton','Dennery Segment']];
+const MOV=[{t:'Harbour Lights',k:'Caribbean movies',y:2026,r:4.6},{t:'The Last Fishing Boat',k:'Documentaries',y:2025,r:4.8},{t:'Kwéyòl Kitchen',k:'Original productions',y:2026,r:4.4},{t:'Mango Season',k:'Short films',y:2026,r:4.2},{t:'Village Ting',k:'Comedy series',y:2026,r:4.5},{t:'Behind the Mas',k:'Behind the scenes',y:2026,r:4.3},{t:'Saltwater Promise',k:'Independent',y:2025,r:4.1},{t:'Pitons Rising (trailer)',k:'Trailers & premieres',y:2027,r:0}];
+const MCATS=['All','Caribbean movies','Short films','Independent','Documentaries','Comedy series','Trailers & premieres','Behind the scenes','Original productions'];
+const TCATS=['All','Singers & musicians','Actors','DJs & producers','Dancers','Comedians','Filmmakers','Models','Content creators','Poets & spoken word'];
+const TAL=[{n:'Jada Louis',k:'Singers & musicians',c:'Castries'},{n:'Kervin Paul',k:'Comedians',c:'Dennery'},{n:'Shanice Augustin',k:'Dancers',c:'Vieux Fort'},{n:'Theo Edmund',k:'Filmmakers',c:'Babonneau'},{n:'MC Nesta',k:'DJs & producers',c:'Gros Islet'},{n:'Amara Felix',k:'Poets & spoken word',c:'Laborie'},{n:'Devon Prospere',k:'Actors',c:'Choiseul'},{n:'Ria Jules',k:'Content creators',c:'Anse La Raye'}];
+const ay=ast().getUTCFullYear(),am=ast().getUTCMonth();
+const EV=[
+ {t:'Youth Choir Carol Night',k:'Cultural celebrations',d:'2026-12-20T18:30',p:'Derek Walcott Square, Castries',tk:0,ls:1},
+ {t:'Gros Islet Friday Night Street Party',k:'Entertainment nightlife',d:'2026-12-18T20:00',p:'Gros Islet',tk:0},
+ {t:'Christmas Day Gospel Concert',k:'Concerts',d:'2026-12-25T17:00',p:'NINEONEONE TV studio',tk:25,ls:1},
+ {t:'New Year’s Eve Countdown Live',k:'Upcoming livestreams',d:'2026-12-31T22:00',p:'Live on TV & radio',tk:0,ls:1},
+ {t:'Soca Monarch Preview Night',k:'Concerts',d:'2027-01-09T20:00',p:'Beausejour grounds',tk:60},
+ {t:'Community Town Hall: Road Safety',k:'Public meetings',d:'2027-01-14T18:00',p:'Vieux Fort Square',tk:0},
+ {t:'Premiere: Harbour Lights',k:'Movie premieres',d:'2027-01-16T19:30',p:'Castries',tk:35,ls:1},
+ {t:'Inter-District Football Final',k:'Sporting events',d:'2027-01-23T16:00',p:'Daren Sammy Cricket Ground',tk:20,ls:1},
+ {t:'Independence Day Celebrations',k:'Cultural celebrations',d:'2027-02-22T09:00',p:'Island-wide',tk:0,ls:1}];
+const ECATS=['All','Concerts','Carnival','Festivals','Sporting events','Community activities','Movie premieres','Upcoming livestreams','Cultural celebrations','Public meetings','Entertainment nightlife'];
+const evDate=e=>new Date(Date.parse(e.d+':00Z')+OFF);
+const SVC=['Funeral livestreaming','Weddings','Birthday celebrations','Corporate events','Church services','Graduations','Concerts & festivals','Sporting events','Conferences','Photography & videography','TV & radio advertising','Commercial production'];
+const PK=[{n:'Essential stream',p:650,f:['1 camera, HD','Up to 2 hours','Facebook & YouTube stream','Replay link']},{n:'Professional',p:1350,f:['2–3 cameras, HD','Up to 4 hours','Graphics & lower-thirds','Edited highlight video'],hot:1},{n:'Premium broadcast',p:2700,f:['Multi-camera 4K','Full day','Aired on NINEONEONE TV','Photography included']}];
+const FARM=[['Modern farming techniques','Precision planting, mulching and drip lines'],['Backyard gardening','Grow seasoning, greens and peppers at home'],['Best planting seasons','Match crops to dry and wet seasons'],['Crop selection','What sells and what thrives in your area'],['Soil preparation','Testing, compost and raised beds'],['Organic farming','Natural fertilisers and pest control'],['Irrigation','Drip, rain catchment and water saving'],['Pest & disease management','Spot, prevent and treat early'],['Livestock farming','Goats, pigs, poultry and sheep'],['Hydroponics','Soil-free growing for small spaces'],['Harvesting & storage','Reduce losses after harvest'],['Farmer interviews','Lessons from growers island-wide']];
+const CROPS=[['Tomatoes',[0,1,9,10],[2,3,11]],['Sweet peppers',[0,1,8,9],[3,4,11]],['Lettuce & greens',[0,1,2,10,11],[1,2,3,11,0]],['Christophene',[5,6],[9,10,11]],['Dasheen',[4,5,6],[0,1,2]],['Sweet potato',[4,5],[9,10]],['Pigeon peas',[5,6],[11,0,1]],['Cucumber',[0,1,9,10],[2,3,11,0]]];
+const PRICES=[['Tomatoes','lb','4.50','▲'],['Sweet peppers','lb','6.00','▬'],['Dasheen','lb','2.75','▼'],['Green figs','dozen','5.00','▬'],['Plantain','lb','2.50','▲'],['Lettuce','head','4.00','▬'],['Christophene','each','2.00','▼']];
+const DJS=[{n:'Sister Grace',r:'Sak Pasé co-host · gospel & morning prayer'},{n:'Selector Ras',r:'Reggae Sundays'},{n:'DJ Pyton',r:'Dennery Segment drive time'},{n:'JAHIM',r:'Crossing Midnight host'}];
+
+/* home */
+const feat=[{t:'SAK PASÉ',s:'Weekday mornings 5–7 AM',h:'#sak-pase',i:4},{t:'CROSSING MIDNIGHT',s:'Thursdays 11 PM · 18+',h:'#crossing-midnight',i:2},{t:'RISING STARS',s:'Submit your talent today',h:'#rising-stars',i:1},{t:'HARBOUR LIGHTS',s:'Premiere 16 January',h:'#movies',i:0},{t:'FROM SOIL TO SUCCESS',s:'Farming lessons',h:'#farming',i:5},{t:'BOOK A LIVESTREAM',s:'Funerals, weddings & events',h:'#services',i:3}];
+$('#feat').innerHTML=feat.map(f=>`<a href="${f.h}" style="text-decoration:none"><div class="thumb" style="background:${g(f.i)};aspect-ratio:16/10;font-size:40px">${f.t}</div><p style="margin:.5em 2px;font-weight:600">${f.s}</p></a>`).join('');
+$$('[data-car]').forEach(b=>b.onclick=()=>{const c=$('#feat');c.scrollBy({left:c.clientWidth*.8*b.dataset.car,behavior:'smooth'})});
+$('#feat').onkeydown=e=>{if(e.key=='ArrowRight'||e.key=='ArrowLeft'){e.preventDefault();$('#feat').scrollBy({left:(e.key=='ArrowRight'?1:-1)*300,behavior:'smooth'})}};
+const ago=m=>m<60?m+' min ago':(m/60|0)+' hr ago';
+const newsCard=(n,i)=>`<article class="card"><div class="thumb" style="background:${g(i)};font-size:20px">${esc(n.c)}${n.vid?'<span class="tag live" style="position:absolute;top:8px;left:8px">▶ VIDEO</span>':''}</div><h3 style="margin-top:10px">${esc(n.t)}</h3><p class="small mut">${esc(n.s)}</p><p class="small">${ago(n.m)} ${n.v?'<span class="ver">✓ Verified</span>':''}</p></article>`;
+const drawHomeNews=()=>$('#homeNews').innerHTML=NEWS.slice(0,4).map(newsCard).join('');
+const artCard=(a,i)=>`<div class="card" style="text-align:center"><div class="av" style="background:${g(i)};margin:0 auto;width:80px;height:80px;font-size:30px">${ini(a.n)}</div><h3 style="margin:10px 0 2px">${esc(a.n)}</h3><p class="small mut">${esc(a.g||a.k)} · ${esc(a.f||a.c)}</p><button data-follow="${esc(a.n)}">${(S.get('follow',[])).includes(a.n)?'✓ Following':'+ Follow'}</button></div>`;
+$('#homeArtists').innerHTML=ART.slice(0,4).map(artCard).join('');
+$('#homeRel').innerHTML=SONGS.slice(0,2).map((s,i)=>`<div class="card"><div class="thumb" style="background:${g(i+3)}">${esc(s[0])}</div><p><b>${esc(s[1])}</b> · new single</p></div>`).join('')+MOV.slice(0,2).map((m,i)=>`<div class="card"><div class="thumb" style="background:${g(i+5)}">${esc(m.t)}</div><p><b>${esc(m.k)}</b> · ${m.y}</p></div>`).join('');
+const TOPV=[['Sak Pasé: best of the week',48],['Carnival 2026 road march highlights',112],['Crossing Midnight: “Love after 40”',35],['Kwéyòl Kitchen: bouyon recipe',22]];
+$('#homeTop').innerHTML=TOPV.map((v,i)=>`<button class="card" data-play="${esc(v[0])}" style="display:block;text-align:left;border-radius:18px;height:auto;padding:14px"><div class="thumb" style="background:${g(i+1)}">▶</div><p><b>${esc(v[0])}</b><br><span class="small mut">${v[1]}K views · sample</span></p></button>`).join('');
+const socials=[['Facebook','https://facebook.com'],['Instagram','https://instagram.com'],['TikTok','https://tiktok.com'],['YouTube','https://youtube.com'],['WhatsApp','https://wa.me/17582851311'],['X','https://x.com'],['Threads','https://threads.net'],['Snapchat','https://snapchat.com'],['Spotify','https://open.spotify.com'],['Apple Podcasts','https://podcasts.apple.com']];
+['#soc1','#soc2'].forEach(s=>$(s).innerHTML=socials.map(([n,u])=>`<a class="btn" style="min-height:40px" href="${n=='YouTube'&&cfg.youtube?esc(cfg.youtube):u}">${n}</a>`).join(''));
+const appCard=()=>`<h3>Get the app</h3><p class="small mut">Install NINEONEONE MEDIA on your phone for alerts and one-tap live TV.</p><div class="row"><button class="red" data-install>⬇ Install NINEONEONE MEDIA</button><button data-a2hs>Add to Home Screen</button></div><div class="row" style="margin-top:8px"><a class="btn" ${cfg.appStore?`href="${esc(cfg.appStore)}"`:'aria-disabled="true" style="opacity:.45;pointer-events:none"'}> Download on the App Store</a><a class="btn" ${cfg.playStore?`href="${esc(cfg.playStore)}"`:'aria-disabled="true" style="opacity:.45;pointer-events:none"'}>▶ Get it on Google Play</a></div><p class="small mut">${cfg.appStore||cfg.playStore?'':'Store buttons switch on once your app links are added.'}</p><div class="qr" style="background:#fff;padding:8px;border-radius:10px;width:max-content;margin-top:8px"></div><p class="small mut">Scan to open on your phone</p>`;
+const drawApp=()=>{['#appCard1','#appCard2'].forEach(s=>$(s).innerHTML=appCard());const q=()=>{if(window.QRCode)$$('.qr').forEach(el=>{el.innerHTML='';new QRCode(el,{text:'https://www.thenineoneonemedia.com',width:110,height:110,colorDark:'#0a1230'})});else $$('.qr').forEach(el=>el.textContent='QR code loading…')};q();if(!window.QRCode)addEventListener('load',q,{once:true})};
+drawApp();
+let dpr=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();dpr=e});
+const a2hs=()=>modal(`<h2>Add to Home Screen</h2><p><b>iPhone / iPad (Safari):</b> tap Share, then “Add to Home Screen”.</p><p><b>Android (Chrome):</b> tap ⋮ menu, then “Install app” or “Add to Home screen”.</p><p><b>Desktop:</b> click the install icon in the address bar.</p><p class="small mut">Works once the site is live at thenineoneonemedia.com with its app manifest and service worker.</p>`);
+
+/* schedule renders */
+function drawSched(){const n=onNow(),u=upNext();$('#heroNow').textContent=n.t;$('#tvNow').textContent='On now: '+n.t;
+ $('#heroNext').textContent=u.x.t+' · '+fAST(at(u.day,hm(u.x.s)))+' AST';$('#heroTime').textContent=fAST(new Date())+' Saint Lucia · '+new Date().toLocaleTimeString([],{hour:'numeric',minute:'2-digit'})+' your time';
+ const dow=ast().getUTCDay();$('#guide').innerHTML=schedRows(dow,0);
+ const l=dayList(dow);const m=ast().getUTCHours()*60+ast().getUTCMinutes();
+ $('#homeSched').innerHTML=l.filter(x=>hm(x.e)>m).slice(0,5).map(x=>{const t=at(0,hm(x.s));return`<div class="li"><div style="width:74px;flex:none"><b>${fAST(t)}</b><br><span class="small mut">${t.toLocaleTimeString([],{hour:'numeric',minute:'2-digit'})} you</span></div><div>${x===n?'<span class="tag live">ON NOW</span> ':''}${x.v?`<a href="#${x.v}">${esc(x.t)}</a>`:esc(x.t)}</div></div>`}).join('');
+ $('#rShow').textContent=n.t;}
+let selDay=ast().getUTCDay();const DN=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+function drawWeek(){$('#dayChips').innerHTML=DN.map((d,i)=>`<button aria-pressed="${i==selDay}" data-day="${i}">${d}</button>`).join('');const off=(selDay-ast().getUTCDay()+7)%7;$('#weekG').innerHTML=schedRows(selDay,off)}
+$('#dayChips').onclick=e=>{const b=e.target.closest('[data-day]');if(b){selDay=+b.dataset.day;drawWeek()}};
+drawSched();drawWeek();drawHomeNews();
+const spT=()=>nextOcc(WK,300),cmT=()=>nextOcc([4],1380);
+function tickCD(){$('#spCd').innerHTML=cdHTML(spT());$('#cmCd').innerHTML=cdHTML(cmT());
+ $('#spCd1').textContent='Next show '+fLoc(spT())+' your time';$('#cmCd1').textContent='Next episode '+fLoc(cmT())+' your time';
+ $$('[data-cd]').forEach(el=>el.innerHTML=cdHTML(+el.dataset.cd))}
+setInterval(()=>{tickCD();if(new Date().getSeconds()==0)drawSched()},1000);
+
+/* events */
+const upcoming=()=>EV.filter(e=>evDate(e)>Date.now()).sort((a,b)=>evDate(a)-evDate(b));
+const gcal=e=>{const s=evDate(e),f=d=>d.toISOString().replace(/[-:]|\.\d+/g,'');return`https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(e.t)}&dates=${f(s)}/${f(new Date(+s+2*3600e3))}&location=${encodeURIComponent(e.p)}&details=${encodeURIComponent('NINEONEONE MEDIA · thenineoneonemedia.com')}`};
+const evCard=(e,i)=>{const t=evDate(e);return`<div class="card" style="margin-bottom:12px"><span class="tag">${esc(e.k)}</span> ${e.ls?'<span class="tag live">LIVESTREAM</span>':''}<h3 style="margin-top:8px">${esc(e.t)}</h3><p class="small">${t.toLocaleDateString([], {weekday:'short',day:'numeric',month:'short'})} · ${fAST(t)} AST (${t.toLocaleTimeString([],{hour:'numeric',minute:'2-digit'})} your time) · ${esc(e.p)}</p><div class="cd" data-cd="${+t}" style="margin:8px 0"></div><div class="row">${e.tk?`<button class="red" data-tix="${EV.indexOf(e)}">Tickets EC$${e.tk}</button>`:'<span class="tag">Free</span>'}<button data-remind="${esc(e.t)}|${+t}">🔔 Remind me</button><a class="btn" href="${gcal(e)}">+ Calendar</a><button data-share="events">Share</button></div></div>`};
+$('#homeEvents').innerHTML=upcoming().slice(0,3).map(evCard).join('');
+let evCat='All',calM=new Date(Date.UTC(ay,am,1));
+function drawEvents(){$('#evChips').innerHTML=ECATS.map(c=>`<button aria-pressed="${c==evCat}" data-ec="${c}">${c}</button>`).join('');
+ $('#evList').innerHTML=upcoming().filter(e=>evCat=='All'||e.k==evCat).map(evCard).join('')||'<p class="mut">No upcoming events in this category.</p>';
+ const y=calM.getUTCFullYear(),m=calM.getUTCMonth();$('#mTitle').textContent=calM.toLocaleDateString('en-US',{month:'long',year:'numeric',timeZone:'UTC'});
+ const first=new Date(Date.UTC(y,m,1)).getUTCDay(),n=new Date(Date.UTC(y,m+1,0)).getUTCDate();const a=ast();
+ let h=DN.map(d=>`<div class="h">${d}</div>`).join('')+'<div></div>'.repeat(first);
+ for(let d=1;d<=n;d++){const ds=`${y}-${String(m+1).padStart(2,'0')}-${String(d).padStart(2,'0')}`;const es=EV.filter(e=>e.d.startsWith(ds));const td=a.getUTCFullYear()==y&&a.getUTCMonth()==m&&a.getUTCDate()==d;
+  h+=`<button class="${es.length?'has':''} ${td?'td':''}" data-cal="${ds}" aria-label="${ds}${es.length?', '+es.length+' event':''}"><b>${d}</b>${es.length?`<br><span class="small">${esc(es[0].t.slice(0,14))}…</span>`:''}</button>`}
+ $('#calg').innerHTML=h;tickCD()}
+$('#evChips').onclick=e=>{const b=e.target.closest('[data-ec]');if(b){evCat=b.dataset.ec;drawEvents()}};
+$('#pm').onclick=()=>{calM=new Date(Date.UTC(calM.getUTCFullYear(),calM.getUTCMonth()-1,1));drawEvents()};
+$('#nm').onclick=()=>{calM=new Date(Date.UTC(calM.getUTCFullYear(),calM.getUTCMonth()+1,1));drawEvents()};
+$('#calg').onclick=e=>{const b=e.target.closest('[data-cal]');if(!b)return;const es=EV.filter(x=>x.d.startsWith(b.dataset.cal));modal(`<h2>${b.dataset.cal}</h2>`+(es.length?es.map(evCard).join(''):'<p class="mut">No events listed for this day.</p>'));tickCD()};
+drawEvents();
+
+/* news */
+let nCat='All';
+function drawNews(){$('#newsChips').innerHTML=NCATS.map(c=>`<button aria-pressed="${c==nCat}" data-nc="${c}">${c}</button>`).join('');
+ $('#newsList').innerHTML=NEWS.filter(n=>nCat=='All'||n.c==nCat).map((n,i)=>`<article class="card art2"><div class="thumb" style="background:${g(i)};font-size:20px">${esc(n.c)}${n.vid?'<span class="tag live" style="position:absolute;top:8px;left:8px">▶ VIDEO</span>':''}</div><div><span class="tag">${esc(n.c)}</span> ${n.v?'<span class="ver">✓ Verified source</span>':''}<h3 style="margin-top:6px">${esc(n.t)}</h3><p class="mut">${esc(n.s)}</p><p class="small">🕒 ${new Date(Date.now()-n.m*60e3).toLocaleString([], {day:'numeric',month:'short',hour:'numeric',minute:'2-digit'})} · ${ago(n.m)} <button data-share="news" style="min-height:36px">Share</button></p></div></article>`).join('')||'<p class="mut">No stories in this category yet.</p>'}
+$('#newsChips').onclick=e=>{const b=e.target.closest('[data-nc]');if(b){nCat=b.dataset.nc;drawNews()}};drawNews();
+
+/* memorials */
+let mLang='English';
+const comms=[...new Set(MEM.map(m=>m.c))];$('#mC').innerHTML+=comms.map(c=>`<option>${esc(c)}</option>`).join('');
+function drawMem(){$('#memLang').innerHTML=['English','Kwéyòl','Video & audio'].map(l=>`<button aria-pressed="${l==mLang}" data-ml="${l}">${l}</button>`).join('');
+ const q=$('#mQ').value.toLowerCase(),c=$('#mC').value,d=$('#mD').value;
+ const L=MEM.filter(m=>(!q||m.n.toLowerCase().includes(q))&&(!c||m.c==c)&&(!d||m.f.startsWith(d))&&(mLang!='Kwéyòl'||m.kw));
+ $('#memList').innerHTML=L.map(m=>`<button class="card mcard" data-mem="${m.id}"><div class="portrait">${ini(m.n)}</div><div><h3 style="font-size:24px;margin:0">${esc(m.n)}</h3><p class="small" style="margin:2px 0">${m.a?'Age '+m.a+' · ':''}${esc(m.c)}</p><p class="small" style="margin:2px 0">Funeral ${new Date(m.f).toLocaleDateString([], {weekday:'short',day:'numeric',month:'short'})} · ${new Date(m.f).toLocaleTimeString([],{hour:'numeric',minute:'2-digit'})}</p><p class="small" style="margin:4px 0">${m.kw?'<span class="tag">Kwéyòl</span> ':''}${m.ls?'<span class="tag">Livestream</span> ':''}<span class="candle">🕯</span> ${candles(m.id)}</p></div></button>`).join('')||'<p>No announcements match your search.</p>';
+ $('#homeMem').innerHTML=MEM.slice(0,3).map(m=>`<a class="li" href="#memorials" data-memlink="${m.id}" style="text-decoration:none"><div class="portrait" style="width:48px;font-size:18px">${ini(m.n)}</div><div><b style="font-family:'Cormorant Garamond';font-size:20px">${esc(m.n)}</b><br><span class="small mut">${esc(m.c)} · Funeral ${new Date(m.f).toLocaleDateString([], {day:'numeric',month:'short'})}</span></div></a>`).join('')+'<p class="note">Sample entries.</p>';
+ $('#funerals').innerHTML=MEM.filter(m=>new Date(m.f)>Date.now()).sort((a,b)=>new Date(a.f)-new Date(b.f)).map(m=>`<div class="li"><div><b>${esc(m.n)}</b><br><span class="small">${new Date(m.f).toLocaleString([], {weekday:'short',day:'numeric',month:'short',hour:'numeric',minute:'2-digit'})} · ${esc(m.l)}</span></div></div>`).join('')}
+const candles=id=>(S.get('cand',{})[id]||0)+[12,31,8,19][id.charCodeAt(1)%4];
+['#mQ','#mC','#mD'].forEach(s=>$(s).oninput=drawMem);
+$('#memLang').onclick=e=>{const b=e.target.closest('[data-ml]');if(b){mLang=b.dataset.ml;drawMem()}};
+function openMem(id){const m=MEM.find(x=>x.id==id);if(!m)return;const cb=S.get('cb_'+id,[]);
+ modal(`<div class="mem" style="margin:-22px;padding:22px;border-radius:20px"><div class="mcard" style="padding:0"><div class="portrait">${ini(m.n)}</div><div><p class="gold small" style="margin:0;font-weight:700">In loving memory</p><h2 style="margin:0">${esc(m.n)}</h2><p class="small">${m.a?'Age '+m.a+' · ':''}${esc(m.c)} · Passed ${new Date(m.d).toLocaleDateString([], {day:'numeric',month:'long',year:'numeric',timeZone:'UTC'})}</p></div></div>
+ <p>${esc(m.b)}</p>${m.kw?'<p class="small"><span class="tag">Kwéyòl</span> Kwéyòl announcement text is added by the family or editors on approval.</p>':''}
+ <div class="card"><b>Funeral service</b><br>${new Date(m.f).toLocaleString([], {weekday:'long',day:'numeric',month:'long',hour:'numeric',minute:'2-digit'})}<br>${esc(m.l)}<div class="row" style="margin-top:8px">${m.ls?'<a class="btn red" href="#live-tv">▶ Funeral livestream</a>':''}<button data-play="Announcement: ${esc(m.n)}">🔊 Play announcement</button><button data-copy="memorial-${m.id}">Share memorial</button></div></div>
+ <div class="row" style="margin:12px 0"><button data-candle="${m.id}">🕯 Light a candle (${candles(m.id)})</button><button data-flower="${m.id}">💐 Leave flowers</button></div>
+ <h3>Condolence book</h3><div id="cbl">${cb.map(x=>`<p class="small"><b>${esc(x.n)}</b> — ${esc(x.m)}</p>`).join('')||'<p class="small mut">Be the first to sign.</p>'}</div>
+ <form class="form" data-cb="${m.id}"><label>Your name<input name="n" required></label><label class="full">Message<textarea name="m" rows="2" required></textarea></label><button class="red full">Sign condolence book</button></form></div>`)}
+drawMem();
+
+/* TV */
+const tv=$('#tv');let tvTries=0,hlsObj=null;
+const tvStat=s=>$('#tvStat').textContent=s;
+function startTV(){if(!cfg.tvUrl){toast('Add your TV stream URL in Admin → Streaming to go live');tvStat('Awaiting stream URL');return}
+ $('#tvCard').hidden=true;tvStat('Connecting…');const u=cfg.tvUrl;
+ if(/\.m3u8/i.test(u)&&!tv.canPlayType('application/vnd.apple.mpegurl')){const go=()=>{try{hlsObj&&hlsObj.destroy();hlsObj=new Hls();hlsObj.loadSource(u);hlsObj.attachMedia(tv);hlsObj.on(Hls.Events.ERROR,(e,d)=>{if(d.fatal)reconnect()});tv.play().catch(()=>{})}catch(e){reconnect()}};
+  if(window.Hls)go();else{const s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/hls.js/1.5.13/hls.min.js';s.onload=go;s.onerror=()=>tvStat('Player failed to load');document.body.append(s)}}
+ else{tv.src=u;tv.play().catch(()=>{})}}
+function reconnect(){tvTries++;const w=Math.min(30,2**tvTries);tvStat(`Reconnecting in ${w}s…`);setTimeout(startTV,w*1e3)}
+tv.onplaying=()=>{tvTries=0;tvStat('Live');setMini('tv')};tv.onerror=()=>cfg.tvUrl&&reconnect();tv.onstalled=()=>tvStat('Buffering…');
+$('#tvPlay').onclick=startTV;
+$('#tvFs').onclick=()=>{const p=$('#pl');(p.requestFullscreen||p.webkitRequestFullscreen||(()=>tv.webkitEnterFullscreen&&tv.webkitEnterFullscreen())).call(p)?.catch?.(()=>toast('Full screen not allowed here'))};
+$('#tvPip').onclick=async()=>{try{if(!cfg.tvUrl)throw 0;await tv.requestPictureInPicture()}catch(e){toast(cfg.tvUrl?'Picture-in-picture not supported on this browser':'Picture-in-picture starts once the live stream is connected')}};
+$('#tvCast').onclick=()=>{if(tv.webkitShowPlaybackTargetPicker&&cfg.tvUrl)tv.webkitShowPlaybackTargetPicker();else modal('<h2>Cast to your TV</h2><p><b>AirPlay:</b> on iPhone, iPad or Mac, start the stream and tap the AirPlay icon.</p><p><b>Chromecast:</b> in Chrome, open ⋮ → Cast, or use the cast icon in the player on Android.</p><p class="small mut">Casting works once the live stream URL is connected.</p>')};
+$('#tvQ').onchange=e=>{toast('Quality: '+e.target.value+(e.target.value.startsWith('Low')?' — saves mobile data':''));if(hlsObj){const L=hlsObj.levels||[];const v=e.target.value;hlsObj.currentLevel=v=='Auto'?-1:v.startsWith('Low')?0:L.length-1}};
+$('#tvRem').onclick=()=>{const u=upNext();addRem(u.x.t,+at(u.day,hm(u.x.s)))};
+const VODC=['All','Catch-up','News','Shows','Documentaries','Music'];let vodC='All';
+const VOD=[['Sak Pasé — yesterday’s show','Catch-up'],['Evening News — last night','News'],['Crossing Midnight — last Thursday (18+)','Catch-up'],['Kwéyòl Kitchen ep. 3','Shows'],['The Last Fishing Boat','Documentaries'],['Dennery Segment live session','Music'],['Rising Stars: auditions round 1','Shows'],['Town hall: road safety','News']];
+function drawVod(){$('#vodChips').innerHTML=VODC.map(c=>`<button aria-pressed="${c==vodC}" data-vc="${c}">${c}</button>`).join('');$('#vod').innerHTML=VOD.filter(v=>vodC=='All'||v[1]==vodC).map((v,i)=>`<button class="card" data-play="${esc(v[0])}" style="display:block;text-align:left;height:auto;border-radius:18px;padding:12px"><div class="thumb" style="background:${g(i)}">▶</div><p><b>${esc(v[0])}</b><br><span class="small mut">${v[1]} · sample</span></p></button>`).join('')}
+$('#vodChips').onclick=e=>{const b=e.target.closest('[data-vc]');if(b){vodC=b.dataset.vc;drawVod()}};drawVod();
+
+/* chat */
+const BAD=/\b(idiot|stupid|damn|fool)\b/gi;
+const CHATS={tvChat:[['Marcia','Good morning from Babonneau! 🙌'],['Dwayne (NY)','Watching from Brooklyn, big up Saint Lucia'],['Tash','Shout out to my mom in Micoud']],cmChat:[['Anon','Can men and women really be just friends?'],['Kizzy','JAHIM always keeping it real 🔥']]};
+function drawChat(id){const el=$('#'+id);el.innerHTML=CHATS[id].concat(S.get(id,[])).map(([n,m])=>`<p><b>${esc(n)}</b> ${esc(m)}</p>`).join('');el.scrollTop=el.scrollHeight}
+Object.keys(CHATS).forEach(drawChat);
+
+/* radio */
+const au=new Audio();au.preload='none';let rOn=false,ti=0,demo=null;
+$('#viz').innerHTML='<i></i>'.repeat(14);
+const recent=S.get('recent',[]);
+function setTrack(){const s=SONGS[ti%SONGS.length];$('#rTitle').textContent=s[0];$('#rArtist').textContent=s[1]+' · '+s[2];$('#rArt').style.background=g(ti);$('#rArt').innerHTML=esc(s[1]).replace(' ','<br>');
+ $('#mT').textContent=rOn?s[0]+' — '+s[1]:$('#mT').textContent;
+ const R=[];for(let i=1;i<=6;i++){const x=SONGS[(ti-i+SONGS.length*5)%SONGS.length];R.push(`<div class="li"><div class="av" style="background:${g(ti-i)};border-radius:10px;width:44px;height:44px;font-size:16px">${ini(x[1])}</div><div><b>${esc(x[0])}</b><br><span class="small mut">${esc(x[1])} · ${i*4} min ago</span></div></div>`)}$('#recent').innerHTML=R.join('');
+ if('mediaSession' in navigator)try{navigator.mediaSession.metadata=new MediaMetadata({title:s[0],artist:s[1],album:'NINEONEONE Radio'})}catch(e){}}
+setTrack();
+function radio(on){rOn=on;$('#rPlay').textContent=on?'❚❚':'▶';$('#rPlay').setAttribute('aria-label',on?'Pause radio':'Play radio');
+ if(on){if(cfg.radioUrl){au.src=cfg.radioUrl;au.volume=+$('#rVol').value;au.play().catch(()=>toast('Tap play again to start audio'))}else toast('Demo mode — add your radio stream URL in Admin');
+  clearInterval(demo);demo=setInterval(()=>{$$('#viz i').forEach(i=>i.style.height=(15+Math.random()*85)+'%')},180);setMini('radio')}
+ else{au.pause();clearInterval(demo);$$('#viz i').forEach(i=>i.style.height='20%')}
+ $('#mPlay').textContent=on?'❚❚':'▶'}
+$('#rPlay').onclick=()=>radio(!rOn);$('#rVol').oninput=e=>au.volume=+e.target.value;
+au.onerror=()=>{if(rOn&&cfg.radioUrl){toast('Radio reconnecting…');setTimeout(()=>rOn&&radio(true),3000)}};
+setInterval(()=>{if(rOn){ti++;setTrack()}},45000);
+$('#djs').innerHTML=DJS.map((d,i)=>`<div class="card"><div class="av" style="background:${g(i+2)}">${ini(d.n)}</div><h3 style="margin:10px 0 2px">${esc(d.n)}</h3><p class="small mut">${esc(d.r)}</p><button data-follow="${esc(d.n)}">${S.get('follow',[]).includes(d.n)?'✓ Following':'+ Follow'}</button></div>`).join('');
+$('#rSched').innerHTML=dayList(ast().getUTCDay()).map(x=>`<div class="li"><b style="width:80px;flex:none">${fAST(at(0,hm(x.s)))}</b><span>${esc(x.t)}</span></div>`).join('')+'<p class="note">Times in Saint Lucia (AST).</p>';
+
+/* mini player */
+let miniMode=null;
+function setMini(m){miniMode=m;$('#mini').classList.add('on');if(m=='tv'){$('#mT').textContent='NINEONEONE TV — '+onNow().t;$('#mS').textContent='Live TV';$('#mGo').href='#live-tv';$('#mPlay').textContent=tv.paused?'▶':'❚❚'}else{const s=SONGS[ti%SONGS.length];$('#mT').textContent=s[0]+' — '+s[1];$('#mS').textContent='NINEONEONE Radio · Live';$('#mGo').href='#live-radio'}}
+$('#mPlay').onclick=()=>{if(miniMode=='tv'){tv.paused?tv.play():tv.pause();$('#mPlay').textContent=tv.paused?'▶':'❚❚'}else radio(!rOn)};
+$('#mX').onclick=()=>{radio(false);tv.pause();$('#mini').classList.remove('on')};
+setMini('radio');
+
+/* polls */
+const POLLS={radio:['What should we play next hour?',['Dennery Segment','Reggae','Soca','Zouk & Kompa'],[42,28,35,17]],sak:['Should Saint Lucia have a four-day work week?',['Yes','No','Only for some jobs'],[58,31,24]],cm:['Is it okay to check your partner’s phone?',['Never','Only if there’s a reason','Couples should share everything'],[40,33,27]]};
+function drawPoll(el){const id=el.dataset.poll,[q,o,base]=POLLS[id];const mine=S.get('poll_'+id,null);const v=base.map((b,i)=>b+(mine===i?1:0));const t=v.reduce((a,b)=>a+b,0);
+ el.innerHTML=`<p style="font-weight:600">${esc(q)}</p>`+o.map((x,i)=>mine==null?`<button style="width:100%;margin-bottom:6px;justify-content:flex-start;border-radius:12px" data-vote="${id}|${i}">${esc(x)}</button>`:`<div style="margin-bottom:8px"><div class="row small" style="justify-content:space-between"><span>${esc(x)}${mine===i?' ✓':''}</span><b>${Math.round(v[i]/t*100)}%</b></div><div style="height:8px;border-radius:4px;background:var(--bg3)"><div style="height:100%;width:${v[i]/t*100}%;background:var(--red);border-radius:4px"></div></div></div>`).join('')+`<p class="small mut">${t} votes · sample totals</p>`}
+$$('[data-poll]').forEach(drawPoll);
+
+/* shows */
+$('#spSeg').innerHTML=['Morning prayer & worship','Country & reggae music','Government Notebook','Birthday greetings & shout-outs','Death announcements','Weather reports','Political discussions','Health tips','Agricultural advice','Community discussions','Live phone & WhatsApp interaction'].map(s=>`<li>${s}</li>`).join('');
+$('#spEp').innerHTML=['Fishermen talk fuel prices','Christmas on a budget','Back-to-school health check','Best of the call-ins'].map((t,i)=>`<button class="card" data-play="Sak Pasé: ${t}" style="display:block;text-align:left;height:auto;border-radius:18px;padding:12px"><div class="thumb" style="background:${g(4+i)}">▶</div><p><b>${t}</b></p></button>`).join('');
+$('#cmTopic').textContent='“Love after heartbreak: can you trust again?”';
+$('#cmEp').innerHTML=[['Love after 40','Podcast replay'],['Situationships explained','Video highlight'],['Guest: a marriage counsellor','Guest appearance'],['Confessions night','Podcast replay']].map((x,i)=>`<button class="card" data-play="Crossing Midnight: ${x[0]}" style="display:block;text-align:left;height:auto;border-radius:18px;padding:12px;color:#f4eef8"><div class="thumb" style="background:${g(i%2?2:6)}">▶</div><p><b>${x[0]}</b><br><span class="small">${x[1]}</span></p></button>`).join('');
+const cmOpen=()=>{$('#cmGate').hidden=true;$('#cmBody').hidden=false};
+if(S.get('adult',false))cmOpen();$('#cmYes').onclick=()=>{S.set('adult',true);cmOpen()};
+
+/* music */
+let gen='All';
+function drawMusic(){$('#genres').innerHTML=GEN.map(x=>`<button aria-pressed="${x==gen}" data-gen="${x}">${x}</button>`).join('');
+ const sl=SONGS.filter(s=>gen=='All'||s[2]==gen);
+ $('#rel').innerHTML=sl.slice(0,6).map((s,i)=>`<div class="card"><div class="thumb" style="background:${g(i)}">${esc(s[0])}</div><p><b>${esc(s[0])}</b><br><span class="small mut">${esc(s[1])} · ${esc(s[2])}</span></p><div class="row"><button data-play="${esc(s[0])} — ${esc(s[1])}">▶ Play</button><button data-pl="${esc(s[0])} — ${esc(s[1])}">+ Playlist</button></div></div>`).join('')||'<p class="mut">No releases in this genre yet.</p>';
+ $('#artists').innerHTML=ART.filter(a=>gen=='All'||a.g==gen).map(artCard).join('')}
+$('#genres').onclick=e=>{const b=e.target.closest('[data-gen]');if(b){gen=b.dataset.gen;drawMusic()}};drawMusic();
+$('#top10').innerHTML=SONGS.map((s,i)=>`<li><span class="n">${i+1}</span><span><b>${esc(s[0])}</b><br><span class="small mut">${esc(s[1])}</span></span><button aria-label="Play ${esc(s[0])}" data-play="${esc(s[0])} — ${esc(s[1])}">▶</button></li>`).join('');
+$('#mixes').innerHTML=['Dennery Segment Mix Vol. 7','Soca Warm-Up 2027','Sunday Reggae Roots','Live at the Studio: Ti Kompa'].map((t,i)=>`<button class="card" data-play="${t}" style="display:block;text-align:left;height:auto;border-radius:18px;padding:12px"><div class="thumb" style="background:${g(i+2)}">${t}</div></button>`).join('');
+$('#subGenre').innerHTML=GEN.slice(1).map(x=>`<option>${x}</option>`).join('');
+
+/* movies */
+let mc='All';
+const stars=r=>r?'★'.repeat(Math.round(r))+` ${r}`:'Coming soon';
+const movCard=(m,i)=>{const wl=S.get('wl',[]).includes(m.t);return`<div class="card"><div class="thumb" style="background:${g(i+1)};aspect-ratio:2/3;font-size:30px">${esc(m.t)}</div><p><b>${esc(m.t)}</b><br><span class="small mut">${esc(m.k)} · ${m.y} · ${stars(m.r)}</span></p><div class="row"><button class="red" data-watch="${esc(m.t)}">▶ Watch</button><button data-wl="${esc(m.t)}">${wl?'✓ Saved':'+ Watchlist'}</button></div></div>`};
+function drawMovies(){$('#movChips').innerHTML=MCATS.map(c=>`<button aria-pressed="${c==mc}" data-mc="${c}">${c}</button>`).join('');
+ $('#movs').innerHTML=MOV.filter(m=>mc=='All'||m.k==mc).map(movCard).join('');
+ const w=S.get('wl',[]);$('#wl').innerHTML=MOV.filter(m=>w.includes(m.t)).map(movCard).join('')||'<p class="mut">Tap “+ Watchlist” on any title to save it here.</p>';
+ const cw=S.get('cw',{});const ks=Object.keys(cw);$('#cont').innerHTML=ks.length?`<h2>Continue watching</h2><div class="grid" style="margin-bottom:20px">${ks.map((k,i)=>`<div class="card"><div class="thumb" style="background:${g(i+3)}">${esc(k)}</div><div style="height:6px;background:var(--bg3);border-radius:3px;margin-top:8px"><div style="width:${cw[k]}%;height:100%;background:var(--red);border-radius:3px"></div></div><button style="margin-top:8px" data-watch="${esc(k)}">▶ Resume</button></div>`).join('')}</div>`:''}
+$('#movChips').onclick=e=>{const b=e.target.closest('[data-mc]');if(b){mc=b.dataset.mc;drawMovies()}};drawMovies();
+
+/* rising stars */
+let tc='All';const votes=()=>S.get('votes',{});
+function drawTal(){$('#talChips').innerHTML=TCATS.map(c=>`<button aria-pressed="${c==tc}" data-tc="${c}">${c}</button>`).join('');
+ $('#tal').innerHTML=TAL.filter(t=>tc=='All'||t.k==tc).map((t,i)=>{const v=(votes()[t.n]||[]).length;return`<div class="card"><div class="thumb" style="background:${g(i)}">▶ ${esc(t.n)}</div><p><b>${esc(t.n)}</b><br><span class="small mut">${esc(t.k)} · ${esc(t.c)}</span></p><div class="row"><button class="red" data-vote-t="${esc(t.n)}">★ Vote (${120+i*17+v})</button><button data-book="${esc(t.n)}">Book</button></div></div>`}).join('')||'<p class="mut">No profiles in this category yet — be the first.</p>';
+ const f=TAL[0];$('#fotw').innerHTML=`<span class="tag live">Featured artist of the week</span><div class="thumb" style="background:${g(4)};margin-top:10px">${esc(f.n)}</div><h3 style="margin-top:10px">${esc(f.n)}</h3><p class="small mut">${esc(f.k)} · ${esc(f.c)} · sample</p><button data-play="Rising Stars: ${esc(f.n)} audition">▶ Watch audition</button>`;
+ $('#talCat').innerHTML=TCATS.slice(1).map(c=>`<option>${c}</option>`).join('')}
+$('#talChips').onclick=e=>{const b=e.target.closest('[data-tc]');if(b){tc=b.dataset.tc;drawTal()}};drawTal();
+
+/* farming */
+$('#farmT').innerHTML=FARM.map((f,i)=>`<button class="card" data-farm="${i}" style="display:block;text-align:left;height:auto;border-radius:18px;padding:16px"><div class="thumb" style="background:${['linear-gradient(135deg,#0b5d3b,#2ecc71)','linear-gradient(135deg,#6b4a1a,#e0a400)','linear-gradient(135deg,#1d5b2e,#36e0ff)'][i%3]};font-size:22px">${esc(f[0])}</div><p style="margin-bottom:0"><b>${esc(f[0])}</b><br><span class="small mut">${esc(f[1])}</span></p></button>`).join('');
+const MN='JFMAMJJASOND'.split('');
+$('#cal').innerHTML=`<div class="mo" style="margin-left:110px"><b>${MN.join('</b><b>')}</b></div>`+CROPS.map(([n,s,h])=>`<div style="display:grid;grid-template-columns:110px minmax(0,1fr);align-items:center;margin-top:4px"><span class="small">${n}</span><div class="mo">${MN.map((_,i)=>`<i class="${s.includes(i)?'y':h.includes(i)?'h':''}"></i>`).join('')}</div></div>`).join('');
+$('#prices').innerHTML=PRICES.map(p=>`<tr><td>${p[0]}</td><td>${p[1]}</td><td>${p[2]}</td><td>${p[3]}</td></tr>`).join('');
+const MKT=[['Fresh dasheen, 10 lb bag','EC$25','Babonneau'],['Free-range eggs','EC$18/tray','Mon Repos'],['Seedlings: tomato & pepper','EC$1.50 each','Dennery']].concat(S.get('mkt',[]));
+const drawMkt=()=>$('#mkt').innerHTML=MKT.map(m=>`<div class="li"><div><b>${esc(m[0])}</b><br><span class="small mut">${esc(m[1])} · ${esc(m[2])}</span></div><a class="btn" style="margin-left:auto" href="https://wa.me/17582851311">Contact</a></div>`).join('')+'<p class="note">Sample listings.</p>';drawMkt();
+
+/* services */
+let cur=S.get('cur','EC');
+const money=v=>cur=='EC'?'EC$'+v.toLocaleString():'US$'+Math.round(v/2.7).toLocaleString();
+function drawSvc(){$('#cur').innerHTML=['EC','US'].map(c=>`<button aria-pressed="${c==cur}" data-cur="${c}">${c}$</button>`).join('');
+ $('#svc').innerHTML=SVC.map((s,i)=>`<div class="card"><div class="thumb" style="background:${g(i)};aspect-ratio:3/1;font-size:22px">${esc(s)}</div><button style="margin-top:10px" data-svc="${esc(s)}">Get a quote</button></div>`).join('');
+ $('#pkgs').innerHTML=PK.map(p=>`<div class="card" style="${p.hot?'border:2px solid var(--red)':''}">${p.hot?'<span class="tag live">Most booked</span>':''}<h3 style="margin-top:6px">${p.n}</h3><p style="font:400 40px/1 'Bebas Neue'">from ${money(p.p)}</p><ul class="small" style="padding-left:18px">${p.f.map(f=>`<li>${f}</li>`).join('')}</ul><button class="red" data-pkg="${p.n}">Book this package</button></div>`).join('');
+ $('#svcSel').innerHTML=SVC.map(s=>`<option>${s}</option>`).join('');$('#pkgSel').innerHTML=PK.map(p=>`<option>${p.n} — from ${money(p.p)}</option>`).join('')+'<option>Custom quote</option>'}
+$('#cur').onclick=e=>{const b=e.target.closest('[data-cur]');if(b){cur=b.dataset.cur;S.set('cur',cur);drawSvc()}};drawSvc();
+const booked=[3,4,9,10,16];
+$('#avail').innerHTML=Array.from({length:21},(_,i)=>{const d=at(i+1,0);const b=booked.includes(i);return`<button ${b?'disabled':''} data-avd="${d.toISOString().slice(0,10)}" title="${b?'Booked':'Available'}" style="min-height:48px;padding:2px;border-radius:10px;font-size:12px;${b?'':'border-color:#2ecc71'}">${d.getUTCDate()}<br>${b?'✕':'✓'}</button>`}).join('');
+$('#port').innerHTML=['Funeral livestream','Wedding film','Church service','Concert stream'].map((p,i)=>`<div class="thumb" style="background:${g(i+2)};font-size:18px">${p}</div>`).join('');
+
+/* explore */
+const IDX=[...NEWS.map(n=>({t:n.t,k:'News',h:'news'})),...MEM.map(m=>({t:m.n+' — death announcement',k:'Memorial',h:'memorials'})),...ART.map(a=>({t:a.n+' ('+a.g+')',k:'Artist',h:'music'})),...SONGS.map(s=>({t:s[0]+' — '+s[1],k:'Song',h:'music'})),...MOV.map(m=>({t:m.t,k:'Movie',h:'movies'})),...EV.map(e=>({t:e.t,k:'Event',h:'events'})),...TAL.map(t=>({t:t.n,k:'Rising star',h:'rising-stars'})),...SCHED.map(s=>({t:s.t,k:'Programme',h:s.v||'shows'})),...FARM.map(f=>({t:f[0],k:'Farming',h:'farming'})),...SVC.map(s=>({t:s,k:'Service',h:'services'}))];
+function search(q){q=q.trim().toLowerCase();const r=q?IDX.filter(x=>x.t.toLowerCase().includes(q)||x.k.toLowerCase().includes(q)).slice(0,30):[];
+ $('#eres').innerHTML=q?(r.length?`<p class="mut">${r.length} result${r.length>1?'s':''}</p>`+r.map(x=>`<a class="li" href="#${x.h}" style="text-decoration:none"><span class="tag">${x.k}</span><b>${esc(x.t)}</b></a>`).join(''):'<p class="mut">Nothing found. Try another word.</p>'):''}
+$('#eq').oninput=e=>search(e.target.value);
+$('#hq').onkeydown=e=>{if(e.key=='Enter'){location.hash='explore';$('#eq').value=e.target.value;search(e.target.value)}};
+$('#eall').innerHTML=NAV.slice(1).concat([['sak-pase','SAK PASÉ'],['crossing-midnight','CROSSING MIDNIGHT'],['profile','MY ACCOUNT']]).map(([h,l],i)=>`<a class="thumb" href="#${h}" style="background:${g(i)};aspect-ratio:2/1;text-decoration:none">${l}</a>`).join('');
+
+/* reminders & notifications */
+function addRem(t,ms){const r=S.get('rem',[]);if(!r.some(x=>x.t==t&&x.ms==ms)){r.push({t,ms});S.set('rem',r)}toast('Reminder set: '+t+' · '+new Date(ms).toLocaleString([], {weekday:'short',hour:'numeric',minute:'2-digit'}));try{Notification.requestPermission()}catch(e){}}
+setInterval(()=>{const r=S.get('rem',[]),now=Date.now();const due=r.filter(x=>x.ms<=now&&x.ms>now-6e4*10);due.forEach(x=>{toast('Starting now: '+x.t);try{new Notification('NINEONEONE MEDIA',{body:'Starting now: '+x.t})}catch(e){}});if(due.length)S.set('rem',r.filter(x=>!due.includes(x)))},30000);
+
+/* profile */
+const NT=['Breaking news','Live TV broadcasts','Upcoming programmes','Death announcements','Funeral livestreams','New music & movies','Favourite shows','Emergency announcements'];
+function drawProfile(){const u=S.get('user',null),np=S.get('notif',NT.slice(0,3).concat(['Emergency announcements'])),f=S.get('follow',[]),pl=S.get('pl',[]),hist=S.get('hist',[]),rem=S.get('rem',[]).filter(r=>r.ms>Date.now());
+ $('#prof').innerHTML=(u?`<h1>Hi, ${esc(u.n)}</h1><p class="mut">${esc(u.e)} · free account <button data-out>Sign out</button></p>`:`<div class="card" style="max-width:520px"><h1>Your account</h1><p class="mut">Free. Live TV, radio and news never need an account — sign in to save favourites, playlists and watch history.</p><div class="row"><button data-oauth="Google">Continue with Google</button><button data-oauth="Apple"> Continue with Apple</button></div><form class="form" id="signF" style="margin-top:14px"><label class="full">Name<input name="n" required></label><label class="full">Email<input name="e" type="email" required></label><button class="red full">Create free account / sign in</button></form></div>`)+
+ `<div class="grid" style="margin-top:20px">
+ <div class="card"><h3>Notification preferences</h3>${NT.map(n=>`<label style="display:flex;gap:10px;align-items:center;font-weight:500;min-height:40px"><input type="checkbox" style="width:22px;height:22px" data-np="${n}" ${np.includes(n)?'checked':''}>${n}</label>`).join('')}<button id="pushOn">Allow notifications on this device</button></div>
+ <div class="card"><h3>Following</h3>${f.length?f.map(x=>`<p>✓ ${esc(x)}</p>`).join(''):'<p class="mut small">Follow artists and presenters from Music and Radio.</p>'}<h3 style="margin-top:14px">Reminders</h3>${rem.length?rem.map(r=>`<p class="small">🔔 ${esc(r.t)} · ${new Date(r.ms).toLocaleString([], {weekday:'short',hour:'numeric',minute:'2-digit'})}</p>`).join(''):'<p class="mut small">No reminders yet.</p>'}</div>
+ <div class="card"><h3>My playlist</h3>${pl.length?pl.map(x=>`<p class="small">♪ ${esc(x)}</p>`).join(''):'<p class="mut small">Add songs from the Music page.</p>'}<h3 style="margin-top:14px">Watchlist</h3><p class="small">${S.get('wl',[]).map(esc).join(', ')||'<span class="mut">Empty</span>'}</p></div>
+ <div class="card"><h3>Viewing history</h3>${hist.length?hist.slice(-8).reverse().map(h=>`<p class="small">▶ ${esc(h)}</p>`).join('')+'<button data-clearh>Clear history</button>':'<p class="mut small">Nothing watched yet.</p>'}<h3 style="margin-top:14px">My submissions</h3><p class="small">${S.get('queue',[]).length} sent · ${S.get('queue',[]).filter(q=>q.st=='Pending').length} awaiting review</p></div>
+ <div class="card"><h3>Subscriptions &amp; support</h3><p class="small">Premium membership: ad-free viewing, early premieres, pay-per-view discounts.</p><button class="red" data-pay="Premium membership · from ${money(25)}/month">Go Premium</button> <button data-pay="Supporter donation">Donate</button><p class="small mut" style="margin-top:8px"><a href="#admin">Staff: Admin dashboard</a></p></div></div>`}
+
+/* admin */
+let qf='Pending';
+function drawAdmin(){const q=S.get('queue',[]);
+ $('#kpis').innerHTML=[['Live viewers now','1,284'],['Radio listeners','932'],['Today’s visits','18.6K'],['Pending approvals',q.filter(x=>x.st=='Pending').length],['Bookings this month','27'],['Revenue (month)','EC$14.2K']].map(([l,v])=>`<div class="card"><div class="small mut">${l}</div><div class="kpi">${v}</div></div>`).join('')+'<p class="note" style="grid-column:1/-1">Audience and revenue figures are sample until analytics and payments are connected; pending count is real.</p>';
+ $('#qChips').innerHTML=['Pending','Approved','Rejected'].map(s=>`<button aria-pressed="${s==qf}" data-qf="${s}">${s} (${q.filter(x=>x.st==s).length})</button>`).join('');
+ const L=q.map((x,i)=>({...x,i})).filter(x=>x.st==qf).reverse();
+ $('#queue').innerHTML=L.length?L.map(x=>`<div class="q1"><div class="row" style="justify-content:space-between"><span class="tag">${esc(x.type)}</span><span class="small mut">${new Date(x.at).toLocaleString()}</span></div><div class="small">${Object.entries(x.d).map(([k,v])=>`<b>${esc(k)}:</b> ${esc(v)}`).join(' · ')}</div>${x.st=='Pending'?`<div class="row"><button class="red" data-ap="${x.i}">Approve &amp; publish</button><button data-rj="${x.i}">Reject</button></div>`:''}</div>`).join(''):`<p class="mut small">Nothing ${qf.toLowerCase()}. Submissions from every form on the site land here.</p>`;
+ $('#bnCat').innerHTML=NCATS.slice(1).map(c=>`<option>${c}</option>`).join('');
+ const f=$('#cfgForm');['tvUrl','radioUrl','youtube','appStore','playStore'].forEach(k=>f.elements[k].value=cfg[k]||'');f.elements.ticker.value=cfg.ticker.join('\n');
+ $('#pushLog').innerHTML=S.get('pushes',[]).slice(-4).reverse().map(p=>`<p>📣 ${esc(p.t)}: ${esc(p.m)} · ${new Date(p.at).toLocaleTimeString()}</p>`).join('');
+ $('#todo').innerHTML=['Register thenineoneonemedia.com (Namecheap) and point it at your host','Hosting + database + staff logins (e.g. Supabase or Firebase) to replace this browser-only admin','Streaming provider for 24/7 TV and radio (HLS URL goes in Streaming above)','Payment provider supporting EC$ and US$ (e.g. Stripe, PayPal or a local gateway)','Push notifications service (e.g. OneSignal or Firebase Cloud Messaging)','App manifest, service worker and icons to make the installable app (PWA)','Real Kwéyòl translations reviewed by a native speaker','Licensed music and movie rights before publishing content'].map(t=>`<li>${t}</li>`).join('')}
+$('#cfgForm').onsubmit=e=>{e.preventDefault();const f=e.target.elements;['tvUrl','radioUrl','youtube','appStore','playStore'].forEach(k=>cfg[k]=f[k].value.trim());cfg.ticker=f.ticker.value.split('\n').map(s=>s.trim()).filter(Boolean);S.set('cfg',cfg);drawTick();drawApp();toast('Settings saved')};
+$('#bnForm').onsubmit=e=>{e.preventDefault();const f=e.target.elements;NEWS.unshift({c:f.c.value,t:f.t.value,s:f.s.value,m:0,v:1});if(f.tick.checked){cfg.ticker.unshift(f.t.value);S.set('cfg',cfg);drawTick()}drawNews();drawHomeNews();e.target.reset();toast('Published to News'+(f.tick.checked?' and ticker':''))};
+$('#pushForm').onsubmit=e=>{e.preventDefault();const f=e.target.elements;const p=S.get('pushes',[]);p.push({t:f.t.value,m:f.m.value,at:Date.now()});S.set('pushes',p);try{new Notification('NINEONEONE · '+f.t.value,{body:f.m.value})}catch(x){}e.target.reset();drawAdmin();toast('Notification queued — delivered to subscribers once a push service is connected')};
+
+/* forms */
+document.addEventListener('submit',e=>{const f=e.target;
+ if(f.dataset.form){e.preventDefault();const d={};for(const[k,v]of new FormData(f)){if(v instanceof File){if(v.name)d[k]=(d[k]?d[k]+', ':'')+v.name}else if(v)d[k]=v}
+  const q=S.get('queue',[]);q.push({type:f.dataset.form,d,st:'Pending',at:Date.now()});S.set('queue',q);f.reset();
+  const msg={'Death announcement':'Received. Our team will call to confirm details and arrange payment before publication.','Service booking':'Booking request received. We’ll confirm availability and send a secure payment link.','News tip':'Thank you — your tip went to the newsroom for review.','Marketplace listing':'Listing sent for approval.'}[f.dataset.form]||'Received — pending review. Thank you!';
+  modal(`<h2>Thank you</h2><p>${msg}</p><p class="small mut">Reference N11-${String(q.length).padStart(4,'0')}. Questions? Call or WhatsApp +1 (758) 285-1311.</p>`);return}
+ if(f.dataset.chat){e.preventDefault();const id=f.dataset.chat,m=f.elements.m.value.replace(BAD,w=>'*'.repeat(w.length));const u=S.get('user',null);const L=S.get(id,[]);L.push([u?u.n:'You',m]);S.set(id,L.slice(-40));f.reset();drawChat(id);return}
+ if(f.dataset.cb){e.preventDefault();const id=f.dataset.cb,L=S.get('cb_'+id,[]);L.push({n:f.elements.n.value,m:f.elements.m.value});S.set('cb_'+id,L);openMem(id);toast('Your message was added to the condolence book');return}
+ if(f.id=='signF'){e.preventDefault();S.set('user',{n:f.elements.n.value,e:f.elements.e.value});drawProfile();toast('Welcome to NINEONEONE MEDIA');return}});
+
+/* clicks */
+document.addEventListener('click',e=>{const t=e.target.closest('button,a');if(!t)return;const D=t.dataset;
+ if(D.remind!=null){const[n,ms]=D.remind.split('|');addRem(n,+ms)}
+ else if(D.mem){openMem(D.mem)}
+ else if(D.memlink){setTimeout(()=>openMem(D.memlink),50)}
+ else if(D.candle){const c=S.get('cand',{});c[D.candle]=(c[D.candle]||0)+1;S.set('cand',c);t.textContent='🕯 Candle lit ('+candles(D.candle)+')';drawMem()}
+ else if(D.flower){t.textContent='💐 Flowers left — thank you';t.disabled=true}
+ else if(D.copy!=null||D.share){const url='https://www.thenineoneonemedia.com/#'+(D.share||'memorials');navigator.clipboard?.writeText(url).then(()=>toast('Link copied — paste it into WhatsApp or Facebook'),()=>toast(url))}
+ else if(D.vote){const[id,i]=D.vote.split('|');S.set('poll_'+id,+i);$$(`[data-poll="${id}"]`).forEach(drawPoll);toast('Vote counted')}
+ else if(D.follow){let f=S.get('follow',[]);f=f.includes(D.follow)?f.filter(x=>x!=D.follow):f.concat(D.follow);S.set('follow',f);$$(`[data-follow="${CSS.escape(D.follow)}"]`).forEach(b=>b.textContent=f.includes(D.follow)?'✓ Following':'+ Follow')}
+ else if(D.play){const h=S.get('hist',[]);h.push(D.play);S.set('hist',h.slice(-50));modal(`<div class="player"><div class="card0"><div><h3>${esc(D.play)}</h3><p class="small">On-demand player. This plays once the video or audio file is uploaded in Admin. Sample title.</p></div></div></div>`)}
+ else if(D.pl){const p=S.get('pl',[]);if(!p.includes(D.pl))p.push(D.pl);S.set('pl',p);toast('Added to your playlist')}
+ else if(D.wl){let w=S.get('wl',[]);w=w.includes(D.wl)?w.filter(x=>x!=D.wl):w.concat(D.wl);S.set('wl',w);drawMovies()}
+ else if(D.watch){const cw=S.get('cw',{});cw[D.watch]=Math.min(95,(cw[D.watch]||0)+Math.round(20+Math.random()*30));S.set('cw',cw);const h=S.get('hist',[]);h.push(D.watch);S.set('hist',h);drawMovies();modal(`<div class="player"><div class="card0"><div><h3>${esc(D.watch)}</h3><p class="small">Licensed movie player. Rentals and pay-per-view use the payment provider once connected. Your progress is saved to Continue watching.</p></div></div></div>`)}
+ else if(D.voteT){const v=votes(),day=new Date().toDateString();const L=v[D.voteT]||[];if(L.includes(day))toast('You already voted for '+D.voteT+' today');else{L.push(day);v[D.voteT]=L;S.set('votes',v);drawTal();toast('Vote counted for '+D.voteT)}}
+ else if(D.book){location.hash='rising-stars';setTimeout(()=>{const i=$('[data-form="Talent booking enquiry"] [name=artist]');i.value=D.book;i.scrollIntoView({block:'center'});i.focus()},60)}
+ else if(D.tix!=null){const ev=EV[+D.tix];modal(`<h2>Tickets · ${esc(ev.t)}</h2><form class="form" data-form="Ticket order"><input type="hidden" name="event" value="${esc(ev.t)}"><label>Quantity<input name="qty" type="number" min="1" max="20" value="2" required></label><label>Price<input readonly value="EC$${ev.tk} each (US$${(ev.tk/2.7).toFixed(2)})"></label><label class="full">Name<input name="n" required></label><label class="full">Phone or email<input name="c" required></label><button class="red full">Continue to secure payment</button></form><p class="small mut">Payment provider placeholder — your order is reserved and we’ll send a payment link.</p>`)}
+ else if(D.svc){$('#svcSel').value=D.svc;$('#svcSel').scrollIntoView({block:'center'});$('#svcSel').focus()}
+ else if(D.pkg){$('#pkgSel').selectedIndex=PK.findIndex(p=>p.n==D.pkg);$('#pkgSel').scrollIntoView({block:'center'})}
+ else if(D.avd){$('#bkDate').value=D.avd;$('#bkDate').scrollIntoView({block:'center'});toast('Date selected: '+D.avd)}
+ else if(D.farm!=null){const f=FARM[+D.farm];modal(`<h2>${esc(f[0])}</h2><p>${esc(f[1])}.</p><div class="player" style="margin:10px 0"><div class="card0"><div><h3>Step-by-step video</h3><p class="small">Upload lessons in Admin. English and Kwéyòl versions supported.</p></div></div></div><p class="small mut">Lesson content placeholder.</p>`)}
+ else if(D.install!=null){if(dpr){dpr.prompt();dpr=null}else a2hs()}
+ else if(D.a2hs!=null)a2hs();
+ else if(D.oauth){modal(`<h2>Sign in with ${D.oauth}</h2><p>${D.oauth} sign-in switches on once the site is connected to an auth provider (e.g. Firebase Auth or Supabase). For now, use email below.</p>`)}
+ else if(D.out!=null){S.set('user',null);drawProfile()}
+ else if(D.clearh!=null){S.set('hist',[]);drawProfile()}
+ else if(D.pay){modal(`<h2>${esc(D.pay)}</h2><p>Secure checkout in EC$ or US$ opens here once a payment provider is connected.</p><a class="btn red" href="https://wa.me/17582851311">Arrange by WhatsApp</a>`)}
+ else if(D.qf){qf=D.qf;drawAdmin()}
+ else if(D.ap!=null||D.rj!=null){const q=S.get('queue',[]),i=+(D.ap??D.rj),x=q[i];x.st=D.ap!=null?'Approved':'Rejected';S.set('queue',q);
+  if(x.st=='Approved'&&x.type=='Death announcement'){const m={id:'p'+Date.now(),n:x.d.name,a:+x.d.age||0,c:x.d.community||'',d:x.d.died||new Date().toISOString().slice(0,10),f:x.d.funeral||new Date().toISOString().slice(0,16),l:x.d.loc||'',b:x.d.bio||'',kw:/Kw|Both/.test(x.d.lang||''),ls:/livestream/.test(x.d.pkg||'')};const P=S.get('memPub',[]);P.push(m);S.set('memPub',P);MEM.push(m);drawMem()}
+  if(x.st=='Approved'&&x.type=='Marketplace listing'){const L=S.get('mkt',[]);const r=[x.d.item,x.d.p,x.d.c||''];L.push(r);S.set('mkt',L);MKT.push(r);drawMkt()}
+  drawAdmin();toast(x.type+' '+x.st.toLowerCase())}});
+document.addEventListener('change',e=>{const t=e.target;if(t.dataset.np){let n=S.get('notif',NT.slice(0,3).concat(['Emergency announcements']));n=t.checked?n.concat(t.dataset.np):n.filter(x=>x!=t.dataset.np);S.set('notif',n);toast('Notification preferences saved')}});
+document.addEventListener('click',e=>{if(e.target.id=='pushOn'){try{Notification.requestPermission().then(p=>toast(p=='granted'?'Notifications on':'Notifications not allowed in this browser'))}catch(x){toast('Notifications become available on the live site')}}});
+
+$('#yr').textContent=new Date().getFullYear();
+tickCD();route();
+}
+</script>
+</body>
+</html>
